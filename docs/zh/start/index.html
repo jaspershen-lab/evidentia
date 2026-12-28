@@ -28,7 +28,11 @@
 <nav><a href="../../zh/start/" aria-current="page"><span>01</span> 第一次自查</a><a href="../../zh/files/" ><span>02</span> 文件与项目</a><a href="../../zh/scan/" ><span>03</span> 检测计划与扫描模式</a><a href="../../zh/mapping/" ><span>04</span> 关联文稿与源数据</a><a href="../../zh/review/" ><span>05</span> 证据与人工复核</a><a href="../../zh/share/" ><span>06</span> 报告、隐私与复查</a><a href="../../zh/help/" ><span>07</span> 常见问题</a><a href="../../zh/practice/" ><span>08</span> 模拟练习</a><a href="../../zh/cases/" ><span>09</span> 撤稿案例库</a></nav>
 <div class="eyebrow">本页目录</div><nav id="TableOfContents">
   <ul>
-    <li><a href="#获取桌面测试版">获取桌面测试版</a></li>
+    <li><a href="#下载-evidentia">下载 Evidentia</a></li>
+    <li><a href="#校验下载文件">校验下载文件</a></li>
+    <li><a href="#在-macos-上安装">在 macOS 上安装</a></li>
+    <li><a href="#在-windows-上安装">在 Windows 上安装</a></li>
+    <li><a href="#首次启动更新与卸载">首次启动、更新与卸载</a></li>
     <li><a href="#创建-practice-01">创建 Practice-01</a></li>
     <li><a href="#运行检测">运行检测</a></li>
     <li><a href="#保存一次复核">保存一次复核</a></li>
@@ -37,14 +41,77 @@
 </nav></div>
 </aside>
 <article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
-<h1>第一次自查</h1><p class="lead">只用一份 Excel 表格，走完从新建项目到保存复核记录的流程。无需主稿或账号。</p><h2 id="获取桌面测试版">获取桌面测试版</h2>
-<p>本站提供说明和练习文件，研究材料留在自己的电脑上。如需 0.69.0 测试版，请<a href="mailto:xiaotao.shen@ntu.edu.sg?subject=Evidentia%20preview">联系 Shen Lab</a>，注明系统和处理器型号即可。请勿随邮件发送稿件、数据或受试者标识。</p>
+<h1>第一次自查</h1><p class="lead">只用一份 Excel 表格，走完从新建项目到保存复核记录的流程。无需主稿或账号。</p><h2 id="下载-evidentia">下载 Evidentia</h2>
+
+
+
+
+<section class="downloads" aria-label="软件下载">
+  <div class="packages">
+
+    <a class="package" href="https://github.com/jaspershen-lab/evidentia/releases/download/v0.69.0/Evidentia-0.69.0-mac-arm64.zip">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span>下载 macOS 版<small>Apple 芯片 · ZIP · 157 MiB</small></span>
+    </a>
+
+    <a class="package" href="https://github.com/jaspershen-lab/evidentia/releases/download/v0.69.0/Evidentia-0.69.0-win-x64.zip">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span>下载 Windows 版<small>64 位 x64 · ZIP · 194 MiB</small></span>
+    </a>
+
+  </div>
+  <div class="release-info">
+    <a href="https://github.com/jaspershen-lab/evidentia/releases/tag/v0.69.0">预览版 0.69.0 ↗</a>
+    <a href="https://github.com/jaspershen-lab/evidentia/releases/download/v0.69.0/SHA256SUMS.txt">SHA-256 校验文件</a>
+  </div>
+  <p class="small">Mac 版未经 Apple 公证。Windows 版未签名，尚待实机验证。</p>
+
+</section>
+
+
+<p>按使用电脑的系统和处理器选择安装包。ZIP 内含应用及运行环境，使用内置检测无需另装 Python 或 R，也无需 AI 账号。GitHub 自动生成的 <strong>Source code</strong> 压缩包是网站源码。</p>
 <ul>
-<li><strong>Apple 芯片的 Mac</strong>　将 mac-arm64 压缩包解压至本地，保持 Evidentia.app 完整，在访达中打开。</li>
-<li><strong>Windows x64</strong>　完整解压 win-x64 压缩包，打开 Evidentia-win-x64 文件夹中的 Evidentia.exe。保留同目录的依赖库和资源。Windows 实机验证尚未完成。</li>
-<li>打开前核实安装包来源。如系统拦截，请保留安全设置并联系实验室管理员。</li>
+<li><strong>Mac</strong>　打开苹果菜单，选择 <strong>关于本机</strong>。如果“芯片”显示 Apple M 系列，请下载 Mac 版。本次未提供 Intel Mac 安装包。</li>
+<li><strong>Windows</strong>　打开 <strong>设置 → 系统 → 系统信息</strong>，查看“系统类型”。使用 64 位 Windows 且处理器基于 x64 时，请下载 Windows 版。本次未提供原生 Windows ARM 版或 32 位版。</li>
 </ul>
-<p>软件默认英文，在右上角点击 <strong>中文</strong> 可切换。下载好练习文件后可以断网完成练习。</p>
+<h2 id="校验下载文件">校验下载文件</h2>
+<p>先保留 ZIP 原件。在压缩包所在目录打开“终端”或 PowerShell，只运行对应系统的命令。若浏览器自动解压或为文件改名，请保留原始 ZIP，并在命令中使用实际文件名。</p>
+
+
+
+<div class="verify-box">
+<strong>macOS · Terminal</strong>
+<code>shasum -a 256 "Evidentia-0.69.0-mac-arm64.zip"</code>
+<small>应与下列 SHA-256 一致</small>
+<code>28dae832c8974b624cca2b57ae7be7d23a8bdcd9906ac5d1eb3e5df37a531bca</code>
+</div>
+
+
+<div class="verify-box">
+<strong>Windows · PowerShell</strong>
+<code>Get-FileHash -Algorithm SHA256 -LiteralPath ".\Evidentia-0.69.0-win-x64.zip"</code>
+<small>应与下列 SHA-256 一致</small>
+<code>e1f2744556d720a04b1cda99af25ef6395a2c457f70665ef7a2874233f864972</code>
+</div>
+
+
+<p>逐一比对全部 64 位字符，忽略字母大小写。校验值一致表示文件与本次发布的版本相符，不能单独证明开发者身份。若有差异，请勿打开，重新从上方对应版本下载。</p>
+<h2 id="在-macos-上安装">在 macOS 上安装</h2>
+<ol>
+<li>在访达中双击已校验的 mac-arm64 压缩包。请解压到 iCloud 云盘及其他同步目录以外的本地文件夹。同步软件添加的文件属性可能影响签名检查。</li>
+<li>将 <strong>Evidentia.app</strong> 整体移入 <strong>应用程序</strong>，保留应用包内的全部文件。从访达打开。</li>
+<li>预览版仅有本地临时签名，未经 Apple 公证。若系统阻止打开，请保留安全设置，联系管理员或 <a href="mailto:xiaotao.shen@ntu.edu.sg">Shen Lab</a>。</li>
+</ol>
+<h2 id="在-windows-上安装">在 Windows 上安装</h2>
+<ol>
+<li>右键单击已校验的 win-x64 压缩包，选择 <strong>全部解压缩</strong>。选择可写入且不与云端同步的本地目录。</li>
+<li>进入解压后的 <strong>Evidentia-win-x64</strong> 文件夹，保留资源目录、依赖库及可执行文件，双击 <strong>Evidentia.exe</strong>。直接在压缩包内启动可能导致运行环境缺失。</li>
+<li>本版本未签名。若 Windows 或机构安全策略阻止启动，请停止并联系管理员。压缩包与可执行文件架构已核验，Windows 实机测试尚未完成。</li>
+</ol>
+<h2 id="首次启动更新与卸载">首次启动、更新与卸载</h2>
+<p>打开后核对窗口中的版本号。软件默认英文，点击右上角 <strong>中文</strong> 切换。准备断网使用时，请先下载下方练习表格。研究数据应放在获准的本地项目目录，与程序分开存放。</p>
+<p>更新前先退出软件并完整备份项目。保留旧版，用练习文件验证新版。每个版本单独解压，避免将两个版本的程序目录合并。通过 <strong>打开项目</strong> 选择备份副本，确认历史结果可读。卸载时只移除应用或完整程序目录，保留项目与已导出的报告。</p>
+<p>如需帮助，请说明软件版本、操作系统、处理器及完整报错。请隐去私人路径，勿附稿件、原始数据或个人标识。</p>
 <h2 id="创建-practice-01">创建 Practice-01</h2>
 <ol>
 <li>下载 <a download href="../../downloads/original.xlsx">original.xlsx ↓</a>

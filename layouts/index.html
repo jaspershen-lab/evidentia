@@ -3,9 +3,7 @@
 <div><div class="eyebrow"><i></i>{{ if $zh }}生物医学研究 · 本地桌面软件{{else}}Biomedical research · Local desktop app{{end}}</div>
 <h1>{{ if $zh }}投稿前，<br>把结果核对到<span>源头。</span>{{else}}Check the evidence<br><span>before you submit.</span>{{end}}</h1>
 <p class="lead">{{ .Description }}</p>
-<div class="actions"><a class="button" href="{{ (.Site.GetPage "/start").RelPermalink }}">{{ if $zh }}开始第一次自查{{else}}Start your first check{{end}} →</a>
-<a href="{{ (.Site.GetPage "/practice").RelPermalink }}">{{ if $zh }}下载练习文件{{else}}Get practice files{{end}} ↓</a></div>
-<div class="small">{{ if $zh }}macOS 与 Windows 测试版 · 常规检查无需 AI 密钥{{else}}macOS & Windows preview · No AI key needed for core checks{{end}}</div></div>
+{{ partial "downloads.html" . }}</div>
 <div class="demo">
 <div class="demo-head"><b>{{ if $zh }}练习工作簿{{else}}Practice workbook{{end}}</b><span>original.xlsx &nbsp; / &nbsp; Assay</span></div>
 <table aria-label="Assay"><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>

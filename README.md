@@ -10,7 +10,11 @@ Evidentia 帮助生物医学研究团队在本机完成投稿前自查。本仓�
 - [Practice ZIP](static/downloads/practice.zip) · [模拟练习答案](content/practice.zh.md)
 - [Case library data](data/cases.json) · [双语复核记录空表](static/downloads/worksheet.csv)
 
-For desktop preview 0.69.0, contact [Shen Lab](https://shen-lab.org/). Please do not post manuscripts, identifiable participant data, credentials, exported reports or project folders in issues.
+[Download Evidentia Desktop](https://github.com/jaspershen-lab/evidentia/releases/tag/v0.69.0) · [Installation guide](https://www.shen-lab.org/evidentia/start/) · [中文安装指南](https://www.shen-lab.org/evidentia/zh/start/)
+
+Choose the Apple silicon or Windows x64 ZIP in the release assets and verify it before extraction. This preview is not notarized on macOS and is unsigned on Windows. Physical Windows validation is pending.
+
+Contact [Shen Lab](https://shen-lab.org/) for help. Please do not post manuscripts, identifiable participant data, credentials, exported reports or project folders in issues.
 
 ## Local build
 

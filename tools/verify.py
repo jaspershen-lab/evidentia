@@ -37,6 +37,22 @@ for path, page in pages.items():
             assert unquote(link.fragment) in pages[dest].ids,(path,link)
     if 'zh' not in path.relative_to(root).parts:
         assert root/'zh'/path.relative_to(root) in pages
+version=re.search(r'^version = "([^"]+)"',Path('hugo.toml').read_text(),re.M).group(1)
+base='https://github.com/jaspershen-lab/evidentia/releases'
+packages=json.loads(Path('data/packages.json').read_text())
+assert {p['platform'] for p in packages}=={'mac-arm64','win-x64'}
+for language in ('', 'zh'):
+    for section in ('', 'start'):
+        html=(root/language/section/'index.html').read_text()
+        assert f'href="{base}/tag/v{version}"' in html
+        prefix=f'{base}/download/v{version}/'
+        assert f'href="{prefix}SHA256SUMS.txt"' in html
+        for item in packages:
+            name=f"Evidentia-{version}-{item['platform']}.zip"
+            assert html.count(f'href="{prefix}{name}"')==1, name
+            if section:
+                assert re.fullmatch('[a-f0-9]{64}',item['sha256'])
+                assert item['sha256'] in html and html.count(name)>=2
 cases=json.loads(Path('data/cases.json').read_text(encoding='utf8'))
 assert len({c['doi'] for c in cases})==len({c['notice'] for c in cases})==18
 for c in cases:

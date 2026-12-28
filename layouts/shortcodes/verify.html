@@ -1,0 +1,10 @@
+{{ $v := .Site.Params.version }}
+{{ range .Site.Data.packages }}
+{{ $file := printf "Evidentia-%s-%s.zip" $v .platform }}
+<div class="verify-box">
+<strong>{{ .os }} · {{ if eq .platform "mac-arm64" }}Terminal{{ else }}PowerShell{{ end }}</strong>
+<code>{{ if eq .platform "mac-arm64" }}shasum -a 256 "{{ $file }}"{{ else }}Get-FileHash -Algorithm SHA256 -LiteralPath ".\{{ $file }}"{{ end }}</code>
+<small>{{ if eq $.Page.Lang "zh" }}应与下列 SHA-256 一致{{ else }}Expected SHA-256{{ end }}</small>
+<code>{{ .sha256 }}</code>
+</div>
+{{ end }}

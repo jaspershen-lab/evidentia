@@ -1,0 +1,25 @@
+{{ $zh := eq .Lang "zh" }}
+{{ $v := .Site.Params.version }}
+{{ $base := "https://github.com/jaspershen-lab/evidentia/releases" }}
+{{ $url := printf "%s/download/v%s" $base $v }}
+<section class="downloads" aria-label="{{ if $zh }}软件下载{{ else }}Download Evidentia{{ end }}">
+  <div class="packages">
+{{ range .Site.Data.packages }}
+    <a class="package" href="{{ $url }}/Evidentia-{{ $v }}-{{ .platform }}.zip">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span>{{ if $zh }}下载 {{ .os }} 版{{ else }}Download for {{ .os }}{{ end }}<small>{{ if $zh }}{{ .zh }}{{ else }}{{ .en }}{{ end }} · ZIP · {{ .size }} MiB</small></span>
+    </a>
+{{ end }}
+  </div>
+  <div class="release-info">
+    <a href="{{ $base }}/tag/v{{ $v }}">{{ if $zh }}预览版{{else}}Preview{{end}} {{ $v }} ↗</a>
+    <a href="{{ $url }}/SHA256SUMS.txt">{{ if $zh }}SHA-256 校验文件{{else}}SHA-256 checksums{{end}}</a>
+  </div>
+  <p class="small">{{ if $zh }}Mac 版未经 Apple 公证。Windows 版未签名，尚待实机验证。{{else}}Mac build is not notarized. Windows build is unsigned and awaits testing on a Windows PC.{{end}}</p>
+{{ if .IsHome }}
+  <div class="release-info">
+    <a href="{{ (.Site.GetPage "/start").RelPermalink }}">{{ if $zh }}安装与首次自查{{else}}Install & run your first check{{end}} →</a>
+    <a href="{{ (.Site.GetPage "/practice").RelPermalink }}">{{ if $zh }}模拟练习{{else}}Practice files{{end}}</a>
+  </div>
+{{ end }}
+</section>

@@ -28,7 +28,11 @@
 <nav><a href="../start/" aria-current="page"><span>01</span> Your first check</a><a href="../files/" ><span>02</span> Files &amp; projects</a><a href="../scan/" ><span>03</span> Plan &amp; scan modes</a><a href="../mapping/" ><span>04</span> Link the evidence</a><a href="../review/" ><span>05</span> Review &amp; decisions</a><a href="../share/" ><span>06</span> Reports &amp; privacy</a><a href="../help/" ><span>07</span> Troubleshooting</a><a href="../practice/" ><span>08</span> Practice files</a><a href="../cases/" ><span>09</span> Retraction cases</a></nav>
 <div class="eyebrow">On this page</div><nav id="TableOfContents">
   <ul>
-    <li><a href="#get-the-desktop-preview">Get the desktop preview</a></li>
+    <li><a href="#download-evidentia">Download Evidentia</a></li>
+    <li><a href="#verify-your-download">Verify your download</a></li>
+    <li><a href="#install-on-macos">Install on macOS</a></li>
+    <li><a href="#install-on-windows">Install on Windows</a></li>
+    <li><a href="#first-launch-and-updates">First launch and updates</a></li>
     <li><a href="#create-practice-01">Create Practice-01</a></li>
     <li><a href="#run-the-checks">Run the checks</a></li>
     <li><a href="#save-a-decision">Save a decision</a></li>
@@ -37,14 +41,77 @@
 </nav></div>
 </aside>
 <article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
-<h1>Your first check</h1><p class="lead">Follow a single Excel workbook from import to a saved decision. No manuscript or account is required.</p><h2 id="get-the-desktop-preview">Get the desktop preview</h2>
-<p>This website provides instructions and training files. Keep study materials on your computer. To request the 0.69.0 evaluation build, <a href="mailto:xiaotao.shen@ntu.edu.sg?subject=Evidentia%20preview">contact Shen Lab</a>. Include your operating system and processor. Please leave out manuscripts, data and participant identifiers.</p>
+<h1>Your first check</h1><p class="lead">Follow a single Excel workbook from import to a saved decision. No manuscript or account is required.</p><h2 id="download-evidentia">Download Evidentia</h2>
+
+
+
+
+<section class="downloads" aria-label="Download Evidentia">
+  <div class="packages">
+
+    <a class="package" href="https://github.com/jaspershen-lab/evidentia/releases/download/v0.69.0/Evidentia-0.69.0-mac-arm64.zip">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span>Download for macOS<small>Apple silicon · ZIP · 157 MiB</small></span>
+    </a>
+
+    <a class="package" href="https://github.com/jaspershen-lab/evidentia/releases/download/v0.69.0/Evidentia-0.69.0-win-x64.zip">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      <span>Download for Windows<small>64-bit x64 · ZIP · 194 MiB</small></span>
+    </a>
+
+  </div>
+  <div class="release-info">
+    <a href="https://github.com/jaspershen-lab/evidentia/releases/tag/v0.69.0">Preview 0.69.0 ↗</a>
+    <a href="https://github.com/jaspershen-lab/evidentia/releases/download/v0.69.0/SHA256SUMS.txt">SHA-256 checksums</a>
+  </div>
+  <p class="small">Mac build is not notarized. Windows build is unsigned and awaits testing on a Windows PC.</p>
+
+</section>
+
+
+<p>Choose the package for the computer you will use. The ZIP contains the app and its runtime. No separate Python, R or AI account is required for the built-in checks. GitHub’s automatic <strong>Source code</strong> archives contain this website.</p>
 <ul>
-<li><strong>Mac with Apple silicon</strong> — Extract the mac-arm64 ZIP to a local folder. Keep Evidentia.app intact and open it in Finder.</li>
-<li><strong>Windows x64</strong> — Extract the complete win-x64 ZIP. Open Evidentia.exe inside Evidentia-win-x64. Keep its resources and libraries alongside it. Physical Windows testing is still pending.</li>
-<li>Verify the package origin before opening. If the system blocks it, stop and contact your lab administrator. Keep security protections enabled.</li>
+<li><strong>Mac</strong> — Open the Apple menu and select <strong>About This Mac</strong>. Choose the Mac download if <strong>Chip</strong> shows an Apple M-series chip. This release has no Intel Mac package.</li>
+<li><strong>Windows</strong> — Check <strong>Settings → System → About → System type</strong>. Choose Windows for an x64-based processor with 64-bit Windows. We have no native Windows ARM or 32-bit package in this release.</li>
 </ul>
-<p>The app starts in English. Choose <strong>中文</strong> at the top right to change language. You can disconnect from the network after downloading the examples.</p>
+<h2 id="verify-your-download">Verify your download</h2>
+<p>Before extracting, open Terminal or PowerShell in the folder containing the ZIP. Run the command for your system only. If your browser renamed or automatically extracted the download, keep the original ZIP and use its actual filename.</p>
+
+
+
+<div class="verify-box">
+<strong>macOS · Terminal</strong>
+<code>shasum -a 256 "Evidentia-0.69.0-mac-arm64.zip"</code>
+<small>Expected SHA-256</small>
+<code>28dae832c8974b624cca2b57ae7be7d23a8bdcd9906ac5d1eb3e5df37a531bca</code>
+</div>
+
+
+<div class="verify-box">
+<strong>Windows · PowerShell</strong>
+<code>Get-FileHash -Algorithm SHA256 -LiteralPath ".\Evidentia-0.69.0-win-x64.zip"</code>
+<small>Expected SHA-256</small>
+<code>e1f2744556d720a04b1cda99af25ef6395a2c457f70665ef7a2874233f864972</code>
+</div>
+
+
+<p>Compare all 64 characters, ignoring letter case. A match checks the file against this publication. It does not authenticate the developer. If the values differ, leave the file unopened and download a fresh copy from the linked release.</p>
+<h2 id="install-on-macos">Install on macOS</h2>
+<ol>
+<li>Double-click the verified mac-arm64 ZIP in Finder. Extract to a local folder outside iCloud Drive and other synced folders. Sync software can add metadata that interferes with signature checks.</li>
+<li>Move <strong>Evidentia.app</strong> to <strong>Applications</strong>. Keep the app bundle intact. Open it from Finder.</li>
+<li>This preview uses an ad hoc signature and has no Apple notarization. macOS may prevent it from opening. If that happens, keep the security settings in place and ask your administrator or <a href="mailto:xiaotao.shen@ntu.edu.sg">Shen Lab</a> for help.</li>
+</ol>
+<h2 id="install-on-windows">Install on Windows</h2>
+<ol>
+<li>Right-click the verified win-x64 ZIP and choose <strong>Extract All</strong>. Use a local folder you can write to, outside cloud sync.</li>
+<li>Open the extracted <strong>Evidentia-win-x64</strong> folder. Keep the resources, libraries and executable together. Double-click <strong>Evidentia.exe</strong>. Running from the compressed view can leave the runtime unavailable.</li>
+<li>This build is unsigned. If Windows or an institutional policy blocks it, stop and contact your administrator. The archive and executable architecture have been checked. Testing on a physical Windows PC is pending.</li>
+</ol>
+<h2 id="first-launch-and-updates">First launch and updates</h2>
+<p>Check the preview version in the app window. English is the default. Select <strong>中文</strong> at the top right to switch. Download the workbook below before going offline. Keep research data in an approved local project folder separate from the application.</p>
+<p>Before updating, quit Evidentia and back up complete project folders. Keep the previous version until you have tested the new build with a practice file. Extract a clean copy for each version. Never merge two application folders. Use <strong>Open project</strong> on a backup copy to verify access to prior results. To uninstall, remove only the application or extracted program folder, preserving your projects and exported reports.</p>
+<p>For help, include the version, operating system, processor and exact error message. Redact private paths and omit manuscripts, data and identifiers.</p>
 <h2 id="create-practice-01">Create Practice-01</h2>
 <ol>
 <li>Download <a download href="../downloads/original.xlsx">original.xlsx ↓</a>

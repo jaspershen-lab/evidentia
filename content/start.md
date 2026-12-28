@@ -2,15 +2,42 @@
 {"title":"Your first check","description":"Follow a single Excel workbook from import to a saved decision. No manuscript or account is required.","weight":1,"chapter":true}
 ---
 
-## Get the desktop preview
+## Download Evidentia
 
-This website provides instructions and training files. Keep study materials on your computer. To request the 0.69.0 evaluation build, [contact Shen Lab](mailto:xiaotao.shen@ntu.edu.sg?subject=Evidentia%20preview). Include your operating system and processor. Please leave out manuscripts, data and participant identifiers.
+{{< packages >}}
 
-- **Mac with Apple silicon** — Extract the mac-arm64 ZIP to a local folder. Keep Evidentia.app intact and open it in Finder.
-- **Windows x64** — Extract the complete win-x64 ZIP. Open Evidentia.exe inside Evidentia-win-x64. Keep its resources and libraries alongside it. Physical Windows testing is still pending.
-- Verify the package origin before opening. If the system blocks it, stop and contact your lab administrator. Keep security protections enabled.
+Choose the package for the computer you will use. The ZIP contains the app and its runtime. No separate Python, R or AI account is required for the built-in checks. GitHub’s automatic **Source code** archives contain this website.
 
-The app starts in English. Choose **中文** at the top right to change language. You can disconnect from the network after downloading the examples.
+- **Mac** — Open the Apple menu and select **About This Mac**. Choose the Mac download if **Chip** shows an Apple M-series chip. This release has no Intel Mac package.
+- **Windows** — Check **Settings → System → About → System type**. Choose Windows for an x64-based processor with 64-bit Windows. We have no native Windows ARM or 32-bit package in this release.
+
+## Verify your download
+
+Before extracting, open Terminal or PowerShell in the folder containing the ZIP. Run the command for your system only. If your browser renamed or automatically extracted the download, keep the original ZIP and use its actual filename.
+
+{{< verify >}}
+
+Compare all 64 characters, ignoring letter case. A match checks the file against this publication. It does not authenticate the developer. If the values differ, leave the file unopened and download a fresh copy from the linked release.
+
+## Install on macOS
+
+1. Double-click the verified mac-arm64 ZIP in Finder. Extract to a local folder outside iCloud Drive and other synced folders. Sync software can add metadata that interferes with signature checks.
+2. Move **Evidentia.app** to **Applications**. Keep the app bundle intact. Open it from Finder.
+3. This preview uses an ad hoc signature and has no Apple notarization. macOS may prevent it from opening. If that happens, keep the security settings in place and ask your administrator or [Shen Lab](mailto:xiaotao.shen@ntu.edu.sg) for help.
+
+## Install on Windows
+
+1. Right-click the verified win-x64 ZIP and choose **Extract All**. Use a local folder you can write to, outside cloud sync.
+2. Open the extracted **Evidentia-win-x64** folder. Keep the resources, libraries and executable together. Double-click **Evidentia.exe**. Running from the compressed view can leave the runtime unavailable.
+3. This build is unsigned. If Windows or an institutional policy blocks it, stop and contact your administrator. The archive and executable architecture have been checked. Testing on a physical Windows PC is pending.
+
+## First launch and updates
+
+Check the preview version in the app window. English is the default. Select **中文** at the top right to switch. Download the workbook below before going offline. Keep research data in an approved local project folder separate from the application.
+
+Before updating, quit Evidentia and back up complete project folders. Keep the previous version until you have tested the new build with a practice file. Extract a clean copy for each version. Never merge two application folders. Use **Open project** on a backup copy to verify access to prior results. To uninstall, remove only the application or extracted program folder, preserving your projects and exported reports.
+
+For help, include the version, operating system, processor and exact error message. Redact private paths and omit manuscripts, data and identifiers.
 
 ## Create Practice-01
 

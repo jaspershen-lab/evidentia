@@ -1,0 +1,18 @@
+[
+  {
+    "os": "macOS",
+    "platform": "mac-arm64",
+    "en": "Apple silicon",
+    "zh": "Apple 芯片",
+    "size": 157,
+    "sha256": "28dae832c8974b624cca2b57ae7be7d23a8bdcd9906ac5d1eb3e5df37a531bca"
+  },
+  {
+    "os": "Windows",
+    "platform": "win-x64",
+    "en": "64-bit x64",
+    "zh": "64 位 x64",
+    "size": 194,
+    "sha256": "e1f2744556d720a04b1cda99af25ef6395a2c457f70665ef7a2874233f864972"
+  }
+]
