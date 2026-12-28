@@ -1,0 +1,96 @@
+
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文件与项目 · Evidentia</title><meta name="description" content="先想清楚要验证哪个结果。只查表格时可以直接导入源表，需要复算时再准备对应的文稿和记录。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../../icon.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script>
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="../../zh/"><img src="../../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../../zh/" >首页</a>
+
+<a href="../../zh/start/" aria-current="page">使用指南</a>
+
+<a href="../../zh/practice/" >模拟练习</a>
+
+<a href="../../zh/cases/" >撤稿案例</a>
+</nav>
+<a class="lang" lang="en" hreflang="en" href="../../files/"><span aria-hidden="true">◎</span> English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">使用手册</div>
+<nav><a href="../../zh/start/" ><span>01</span> 第一次自查</a><a href="../../zh/files/" aria-current="page"><span>02</span> 文件与项目</a><a href="../../zh/scan/" ><span>03</span> 检测计划与扫描模式</a><a href="../../zh/mapping/" ><span>04</span> 关联文稿与源数据</a><a href="../../zh/review/" ><span>05</span> 证据与人工复核</a><a href="../../zh/share/" ><span>06</span> 报告、隐私与复查</a><a href="../../zh/help/" ><span>07</span> 常见问题</a><a href="../../zh/practice/" ><span>08</span> 模拟练习</a><a href="../../zh/cases/" ><span>09</span> 撤稿案例库</a></nav>
+<div class="eyebrow">本页目录</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#选择导入区域">选择导入区域</a></li>
+    <li><a href="#逐一命名和核实">逐一命名和核实</a></li>
+    <li><a href="#保留数据结构">保留数据结构</a></li>
+    <li><a href="#保存与恢复">保存与恢复</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>文件与项目</h1><p class="lead">先想清楚要验证哪个结果。只查表格时可以直接导入源表，需要复算时再准备对应的文稿和记录。</p><h2 id="选择导入区域">选择导入区域</h2>
+<table>
+  <thead>
+      <tr>
+          <th>导入区域</th>
+          <th>格式</th>
+          <th>数量</th>
+          <th>用途</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>论文主稿</td>
+          <td>PDF、DOCX</td>
+          <td>0–1</td>
+          <td>正文结果、统计量和图例</td>
+      </tr>
+      <tr>
+          <td>补充材料</td>
+          <td>PDF、DOCX</td>
+          <td>0–1</td>
+          <td>补充结果及与主稿的对照</td>
+      </tr>
+      <tr>
+          <td>源数据</td>
+          <td>XLSX、CSV、TSV</td>
+          <td>多份</td>
+          <td>单元格、公式、数列与矩阵</td>
+      </tr>
+      <tr>
+          <td>原始图片</td>
+          <td>PNG、JPEG、TIFF</td>
+          <td>多份</td>
+          <td>图版和局部相似区域</td>
+      </tr>
+      <tr>
+          <td>分析代码</td>
+          <td>R、PY</td>
+          <td>多份</td>
+          <td>静态核对输入、分组和方法</td>
+      </tr>
+  </tbody>
+</table>
+<p>每一类都可留空，项目至少需要一份文件。总数上限 <strong>32 份</strong>。每份 PDF 最多 <strong>32 MiB</strong>，脚本 <strong>1 MiB</strong>，其他文件 <strong>16 MiB</strong>。CSV、TSV 与脚本使用 UTF-8。压缩包先解压。PDF 页面自动参加图片检查，若需要核对压缩丢失的细节，请同时提供原图。</p>
+<h2 id="逐一命名和核实">逐一命名和核实</h2>
+<p>每份表格和原图都要在旁边选择名称。工作簿和图片可共用“Main figure 1（主图 1）”。具体到子图时可选 <strong>自定义名称</strong>，例如“主图 1B”。编辑后先保存名称。标注不改变文件名，能帮助查找证据，但仅凭同名无法确认绘图使用了哪些单元格。</p>
+<p>项目内使用不同文件名。两份导出都叫 data.csv 时，另存为便于区分的副本，记下与代码原路径的对应关系。保留早期版本。有多份补充文稿时，可以用同一份主稿分别建项目，列出需要人工补做的跨项目比较。</p>
+<h2 id="保留数据结构">保留数据结构</h2>
+<p>查公式要保留原始 XLSX。转成 CSV 会丢失公式、其他工作表和格式。注意样本编号前的零、小数点、缺失值和单位。导入后与原始导出核对行数。配对的两列不能各自排序。</p>
+<h2 id="保存与恢复">保存与恢复</h2>
+<p>本地父目录下会建立包含材料副本、结果和复核记录的项目。关闭后，将整个文件夹备份到获准的位置，保持 <code>evidentia.json</code> 和其他文件在一起。通过 <strong>打开项目</strong> 继续草稿或查看已完成的检测。避免直接修改项目内部文件，避免多人同时写入。</p>
+
+
+<div class="pager"><a href="../../zh/start/">← 第一次自查</a><a href="../../zh/scan/">检测计划与扫描模式 →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · 桌面测试版 0.69.0</strong><br>生物医学科研工作者的投稿前自查工具</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../../zh/share/">隐私与分享</a> · <a href="../../zh/start/">获取测试版</a></div></div></footer>
+</body></html>

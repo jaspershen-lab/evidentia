@@ -1,0 +1,22 @@
+{{ define "main" }}{{ $zh := eq .Lang "zh" }}
+<section class="hero">
+<div><div class="eyebrow"><i></i>{{ if $zh }}生物医学研究 · 本地桌面软件{{else}}Biomedical research · Local desktop app{{end}}</div>
+<h1>{{ if $zh }}投稿前，<br>把结果核对到<span>源头。</span>{{else}}Check the evidence<br><span>before you submit.</span>{{end}}</h1>
+<p class="lead">{{ .Description }}</p>
+<div class="actions"><a class="button" href="{{ (.Site.GetPage "/start").RelPermalink }}">{{ if $zh }}开始第一次自查{{else}}Start your first check{{end}} →</a>
+<a href="{{ (.Site.GetPage "/practice").RelPermalink }}">{{ if $zh }}下载练习文件{{else}}Get practice files{{end}} ↓</a></div>
+<div class="small">{{ if $zh }}macOS 与 Windows 测试版 · 常规检查无需 AI 密钥{{else}}macOS & Windows preview · No AI key needed for core checks{{end}}</div></div>
+<div class="demo">
+<div class="demo-head"><b>{{ if $zh }}练习工作簿{{else}}Practice workbook{{end}}</b><span>original.xlsx &nbsp; / &nbsp; Assay</span></div>
+<table aria-label="Assay"><thead><tr><th></th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>
+<tbody>{{ range $row := .Site.Data.demo }}<tr>{{ range $i,$v := $row }}<td>{{ if and $i (in (slice "B5" "C7" "D4") (printf "%s%v" (index (slice "" "A" "B" "C" "D") $i) (index $row 0))) }}<a class="cell" href="{{ ($.Site.GetPage "/practice").RelPermalink }}#{{index (slice "" "A" "B" "C" "D") $i}}{{index $row 0}}">{{ $v }}</a>{{ else }}{{ $v }}{{end}}</td>{{ end }}</tr>{{ end }}</tbody></table>
+<div id="readout" class="readout" aria-live="polite"><b>D4</b><div><strong>{{if $zh}}公式含失效引用{{else}}Broken reference{{end}}</strong><p>{{if $zh}}核对之前的工作簿，确认原公式指向哪一格。{{else}}Check an earlier workbook to find the intended reference.{{end}}</p></div></div>
+<div class="small">{{ if $zh }}点击三个着色单元格，查看核对方法。{{else}}Select a highlighted cell to see how to review it.{{end}}</div>
+</div></section>
+<section class="band"><div class="eyebrow">{{if $zh}}自查流程{{else}}The workflow{{end}}</div>
+<h2>{{ if $zh }}一份稿件，多位合作者{{else}}One manuscript, many contributors{{end}}</h2>
+<div class="columns">{{ range slice (slice "files" "Gather the files" "汇集材料" "Start with one workbook or bring together the manuscript, supplements, tables, figures and code." "从一份表格开始，也可以汇集主稿、补充材料、源表、原图和代码。") (slice "review" "Review the evidence" "定位证据" "Trace a flag to its cell, paragraph or image region. Check what the software could not assess." "回到具体单元格、段落或图片区域，标明软件无法核查的内容。") (slice "share" "Recheck the revision" "复查修订稿" "Record decisions with your team, check a corrected copy and share a report with the relevant authors." "与合作者记录处理依据，检查修订副本，再向相关作者分享报告。") }}
+<a href="{{ ($.Site.GetPage (index . 0)).RelPermalink }}"><strong>{{ index . (cond $zh 2 1) }} ↗</strong><p>{{index . (cond $zh 4 3)}}</p></a>{{end}}</div></section>
+<section class="feature"><div><div class="eyebrow">{{if $zh}}操作示例 · 01{{else}}Worked example · 01{{end}}</div><h2>{{ if $zh }}公式为何失效？{{else}}Where did the formula break?{{end}}</h2><p>{{if $zh}}看一条实际的证据记录，跟随界面从提示回到原表。练习使用模拟数据，可在断网环境中完成。{{else}}Follow a real evidence record back to the source workbook. This exercise uses synthetic data and works offline.{{end}}</p><a href="{{ (.Site.GetPage "practice").RelPermalink }}#D4">{{if $zh}}跟做练习{{else}}Try the exercise{{end}} →</a></div>{{ partial "shot.html" (dict "lang" .Lang "name" "evidence" "alt" (cond $zh "失效公式的证据详情" "Evidence for the broken formula")) }}</section>
+<section class="band last"><div class="eyebrow">{{if $zh}}真实案例{{else}}Case library{{end}}</div><h2>{{ if $zh }}从 {{len .Site.Data.cases}} 篇撤稿论文学习复核{{else}}Learn from {{ len .Site.Data.cases }} retracted articles{{end}}</h2><p>{{if $zh}}阅读期刊公告，对照原材料，辨别软件提示、人工观察和仍需补充的证据。{{else}}Compare journal notices with source materials. See which patterns generated flags and which needed manual inspection.{{end}}</p><a class="button" href="{{ (.Site.GetPage "cases").RelPermalink }}">{{ if $zh }}按问题浏览{{else}}Browse by issue{{end}} →</a></section>
+{{end}}

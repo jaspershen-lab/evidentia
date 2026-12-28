@@ -1,0 +1,12 @@
+{{ define "main" }}{{ $zh := eq .Lang "zh" }}
+<div class="book {{ if eq .File.TranslationBaseName "cases" }}library{{end}}">
+<aside><div class="side"><div class="eyebrow">{{ if $zh }}使用手册{{else}}User manual{{end}}</div>
+<nav>{{ range .Site.RegularPages.ByWeight }}<a href="{{ .RelPermalink }}" {{if eq . $}}aria-current="page"{{end}}><span>{{ printf "%02d" .Weight }}</span> {{ .Title }}</a>{{end}}</nav>
+{{ if .Params.chapter }}<div class="eyebrow">{{if $zh}}本页目录{{else}}On this page{{end}}</div>{{ .TableOfContents }}{{ end }}</div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; {{ .Site.Params.version }}</div>
+<h1>{{.Title}}</h1><p class="lead">{{.Description}}</p>{{.Content}}
+{{if eq .File.TranslationBaseName "cases"}}{{ partial "cases.html" . }}{{end}}
+<div class="pager">{{range .Site.RegularPages.ByWeight}}{{if eq (sub .Weight $.Weight) -1}}<a href="{{.RelPermalink}}">← {{.Title}}</a>{{end}}{{ if eq (sub .Weight $.Weight) 1 }}<a href="{{.RelPermalink}}">{{.Title}} →</a>{{end}}{{end}}</div>
+</article>
+</div>{{ end }}

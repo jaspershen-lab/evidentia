@@ -1,0 +1,84 @@
+
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>检测计划与扫描模式 · Evidentia</title><meta name="description" content="确认哪些任务已安排、哪些被跳过，以及哪些问题还需要人工判断。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../../icon.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script>
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="../../zh/"><img src="../../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../../zh/" >首页</a>
+
+<a href="../../zh/start/" aria-current="page">使用指南</a>
+
+<a href="../../zh/practice/" >模拟练习</a>
+
+<a href="../../zh/cases/" >撤稿案例</a>
+</nav>
+<a class="lang" lang="en" hreflang="en" href="../../scan/"><span aria-hidden="true">◎</span> English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">使用手册</div>
+<nav><a href="../../zh/start/" ><span>01</span> 第一次自查</a><a href="../../zh/files/" ><span>02</span> 文件与项目</a><a href="../../zh/scan/" aria-current="page"><span>03</span> 检测计划与扫描模式</a><a href="../../zh/mapping/" ><span>04</span> 关联文稿与源数据</a><a href="../../zh/review/" ><span>05</span> 证据与人工复核</a><a href="../../zh/share/" ><span>06</span> 报告、隐私与复查</a><a href="../../zh/help/" ><span>07</span> 常见问题</a><a href="../../zh/practice/" ><span>08</span> 模拟练习</a><a href="../../zh/cases/" ><span>09</span> 撤稿案例库</a></nav>
+<div class="eyebrow">本页目录</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#读懂计划">读懂计划</a></li>
+    <li><a href="#选择扫描模式">选择扫描模式</a></li>
+    <li><a href="#查看一组匹配">查看一组匹配</a></li>
+    <li><a href="#处理覆盖缺口">处理覆盖缺口</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>检测计划与扫描模式</h1><p class="lead">确认哪些任务已安排、哪些被跳过，以及哪些问题还需要人工判断。</p><h2 id="读懂计划">读懂计划</h2>
+<p>点击 <strong>下一步</strong> 后，把计划中的任务与输入逐一核对。只提供工作簿即可检查公式和数值模式。想核实论文中的结果，需要同时提供文稿、对应表格并确认关联。无可读文字层的 PDF 仍可能参加部分图片检查。只有脚本时，依赖输入数据的问题仍需补证。</p>
+<h2 id="选择扫描模式">选择扫描模式</h2>
+<table>
+  <thead>
+      <tr>
+          <th></th>
+          <th>标准扫描</th>
+          <th>深度扫描</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>启用方式</td>
+          <td>默认</td>
+          <td>可选，实验性</td>
+      </tr>
+      <tr>
+          <td>模拟数列参考</td>
+          <td>常见模式</td>
+          <td>保留标准检测，扩大离线搜索</td>
+      </tr>
+      <tr>
+          <td>复核内容</td>
+          <td>标准记录</td>
+          <td>新增组及重叠片段</td>
+      </tr>
+      <tr>
+          <td>开销</td>
+          <td>建议先用</td>
+          <td>需要更多本机计算与复核</td>
+      </tr>
+  </tbody>
+</table>
+<p>开关只影响模拟数列筛查。图片、代码、一般数值及文稿检查不变。深度扫描查找至少连续 8 个符合条件的数值。日期、公式和不可读值可能中断覆盖。参考库有范围限制。两种模式都无需 AI 密钥、安装 R 或对外上传数据。</p>
+<h2 id="查看一组匹配">查看一组匹配</h2>
+<p>打开证据，在下拉框逐段切换，核对文件、方向、坐标、拟合曲线和残差。寻找模拟、插补或数值变换的说明。一组中若只有部分片段能解释，应保持待核并逐段备注。标准和深度结果可能涉及同一批单元格。统计实际问题时要注意去重。</p>
+<h2 id="处理覆盖缺口">处理覆盖缺口</h2>
+<p>点击 <strong>开始检测</strong>。若取消，已完成任务仍会保留。任务中断、表格太短或达到搜索上限时查看覆盖记录。缺少标准结果时，重叠去除可能不完整。请保存整个项目，以便回看逐段证据。要比较两种模式，可用相同输入副本另建项目，记录两个版本。</p>
+
+
+<div class="pager"><a href="../../zh/files/">← 文件与项目</a><a href="../../zh/mapping/">关联文稿与源数据 →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · 桌面测试版 0.69.0</strong><br>生物医学科研工作者的投稿前自查工具</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../../zh/share/">隐私与分享</a> · <a href="../../zh/start/">获取测试版</a></div></div></footer>
+</body></html>

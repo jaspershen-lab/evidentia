@@ -1,0 +1,96 @@
+
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Files &amp; projects · Evidentia</title><meta name="description" content="Choose the narrowest set of files that can answer your question. Add source material when a result needs to be reproduced.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../style.css">
+<script defer src="../site.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../" >Home</a>
+
+<a href="../start/" aria-current="page">User guide</a>
+
+<a href="../practice/" >Practice</a>
+
+<a href="../cases/" >Case library</a>
+</nav>
+<a class="lang" lang="zh-Hans" hreflang="zh-Hans" href="../zh/files/"><span aria-hidden="true">◎</span> 中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">User manual</div>
+<nav><a href="../start/" ><span>01</span> Your first check</a><a href="../files/" aria-current="page"><span>02</span> Files &amp; projects</a><a href="../scan/" ><span>03</span> Plan &amp; scan modes</a><a href="../mapping/" ><span>04</span> Link the evidence</a><a href="../review/" ><span>05</span> Review &amp; decisions</a><a href="../share/" ><span>06</span> Reports &amp; privacy</a><a href="../help/" ><span>07</span> Troubleshooting</a><a href="../practice/" ><span>08</span> Practice files</a><a href="../cases/" ><span>09</span> Retraction cases</a></nav>
+<div class="eyebrow">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#choose-the-right-slot">Choose the right slot</a></li>
+    <li><a href="#name-and-verify-each-input">Name and verify each input</a></li>
+    <li><a href="#preserve-the-data-structure">Preserve the data structure</a></li>
+    <li><a href="#store-and-resume">Store and resume</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>Files &amp; projects</h1><p class="lead">Choose the narrowest set of files that can answer your question. Add source material when a result needs to be reproduced.</p><h2 id="choose-the-right-slot">Choose the right slot</h2>
+<table>
+  <thead>
+      <tr>
+          <th>Upload area</th>
+          <th>Format</th>
+          <th>Number</th>
+          <th>Used for</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>Manuscript</td>
+          <td>PDF, DOCX</td>
+          <td>0–1</td>
+          <td>Results, statistics, legends</td>
+      </tr>
+      <tr>
+          <td>Supplementary materials</td>
+          <td>PDF, DOCX</td>
+          <td>0–1</td>
+          <td>Supplement results and comparison</td>
+      </tr>
+      <tr>
+          <td>Source data</td>
+          <td>XLSX, CSV, TSV</td>
+          <td>Multiple</td>
+          <td>Cells, formulas, patterns, matrix checks</td>
+      </tr>
+      <tr>
+          <td>Original figures</td>
+          <td>PNG, JPEG, TIFF</td>
+          <td>Multiple</td>
+          <td>Panel and region similarities</td>
+      </tr>
+      <tr>
+          <td>Analysis code</td>
+          <td>R, PY</td>
+          <td>Multiple</td>
+          <td>Static input, group and method checks</td>
+      </tr>
+  </tbody>
+</table>
+<p>Every category is optional. Add at least one file. The combined limit is <strong>32 files</strong>. Each PDF may be up to <strong>32 MiB</strong>, each script <strong>1 MiB</strong>, each other file <strong>16 MiB</strong>. Use UTF-8 for delimited tables and scripts. Extract archives before import. PDF pages also enter image checks. Include original image files for details lost in compression.</p>
+<h2 id="name-and-verify-each-input">Name and verify each input</h2>
+<p>Choose a label beside every table and original image. A workbook and a panel may share <strong>Main figure 1</strong>. Use <strong>Custom name</strong> for a specific panel such as Main figure 1B. Save the custom label before moving on. Labels leave the original files unchanged. They help you find evidence but cannot establish which cells produced the panel.</p>
+<p>Use distinct filenames across the project. For duplicate exports called data.csv, make clearly named copies and record the correspondence to paths in the code. Never silently replace an earlier export. If you need several supplement documents, run separate projects with the same manuscript and keep a list of cross-project comparisons to do manually.</p>
+<h2 id="preserve-the-data-structure">Preserve the data structure</h2>
+<p>Keep native XLSX for formula checks. A CSV loses formulas, other tabs and formatting. Protect leading zeros in IDs, decimal separators, missing values and units. Compare imported row counts with the export. Do not sort paired columns independently.</p>
+<h2 id="store-and-resume">Store and resume</h2>
+<p>The parent folder receives a project containing material copies, results and decisions. Back up the entire closed folder to an approved location. Keep <code>evidentia.json</code> with its related files. Use <strong>Open project</strong> to resume a draft or inspect a saved run. Do not edit project internals or run concurrent writes to one project.</p>
+
+
+<div class="pager"><a href="../start/">← Your first check</a><a href="../scan/">Plan &amp; scan modes →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · Desktop preview 0.69.0</strong><br>Pre-submission checks for biomedical research teams</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../share/">Privacy and sharing</a> · <a href="../start/">Get the preview</a></div></div></footer>
+</body></html>

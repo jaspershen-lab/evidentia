@@ -1,0 +1,18 @@
+baseURL = "/"
+title = "Evidentia"
+defaultContentLanguage = "en"
+disableKinds = ["taxonomy","term","RSS","sitemap","robotsTXT","404"]
+relativeURLs = true
+[params]
+version = "0.69.0"
+[languages.en]
+languageCode = "en"
+languageName = "English"
+weight = 1
+[languages.zh]
+languageCode = "zh-Hans"
+languageName = "中文"
+weight = 2
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 2

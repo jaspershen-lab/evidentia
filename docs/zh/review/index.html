@@ -1,0 +1,96 @@
+
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>证据与人工复核 · Evidentia</title><meta name="description" content="每条提示都需要作者核实。记录观察到的事实、核对依据，以及还有哪些不确定之处。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../../icon.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script>
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="../../zh/"><img src="../../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../../zh/" >首页</a>
+
+<a href="../../zh/start/" aria-current="page">使用指南</a>
+
+<a href="../../zh/practice/" >模拟练习</a>
+
+<a href="../../zh/cases/" >撤稿案例</a>
+</nav>
+<a class="lang" lang="en" hreflang="en" href="../../review/"><span aria-hidden="true">◎</span> English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">使用手册</div>
+<nav><a href="../../zh/start/" ><span>01</span> 第一次自查</a><a href="../../zh/files/" ><span>02</span> 文件与项目</a><a href="../../zh/scan/" ><span>03</span> 检测计划与扫描模式</a><a href="../../zh/mapping/" ><span>04</span> 关联文稿与源数据</a><a href="../../zh/review/" aria-current="page"><span>05</span> 证据与人工复核</a><a href="../../zh/share/" ><span>06</span> 报告、隐私与复查</a><a href="../../zh/help/" ><span>07</span> 常见问题</a><a href="../../zh/practice/" ><span>08</span> 模拟练习</a><a href="../../zh/cases/" ><span>09</span> 撤稿案例库</a></nav>
+<div class="eyebrow">本页目录</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#先看覆盖范围">先看覆盖范围</a></li>
+    <li><a href="#查看原始证据">查看原始证据</a></li>
+    <li><a href="#选择复核决定">选择复核决定</a></li>
+    <li><a href="#交接未决问题">交接未决问题</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>证据与人工复核</h1><p class="lead">每条提示都需要作者核实。记录观察到的事实、核对依据，以及还有哪些不确定之处。</p><h2 id="先看覆盖范围">先看覆盖范围</h2>
+<p>在 <strong>项目总览</strong> 展开 <strong>检测覆盖范围与限制</strong>。对照计划与已完成的项目。橙色表示需要核查，灰色表示无法判定，绿色表示相容或无关。条形长度表示记录数。0 / 0 表示没有生成单独记录。已保存决定可计入进度，即使问题仍未解决。</p>
+<figure><a href="../../dash-zh.png"><img loading="lazy" alt="Practice-01 的三条待复核记录" src="../../dash-zh.png"></a><figcaption>Practice-01 的三条待复核记录 · 点击放大</figcaption></figure>
+
+
+<h2 id="查看原始证据">查看原始证据</h2>
+<p>点击 <strong>逐条复核</strong>，或按文件、检测项目及待复核状态筛选。可尝试搜索 D4。选中结果后，若提供 <strong>打开完整证据</strong>，点击查看详情。</p>
+<ul>
+<li><strong>数值重复</strong>　保留表头、完整精度、单位和行顺序，对照两段数据。先查舍入、共用对照、背景扣除与公式，再判断是否错贴。</li>
+<li><strong>Excel</strong>　对照邻近公式及早期导出。常数可能是有依据的例外。重新计算后核对被影响的工作表和结果。</li>
+<li><strong>图片</strong>　定位 A、B，查看叠加图并对照原图。排除相同文字和标尺的影响。相关系数只反映匹配区域的纹理。逐项查看通道、样本、时间及是否计划复用。</li>
+<li><strong>正文与统计</strong>　逐句核实人群、分母和方法。入组人数、完整配对人数分别统计，请分析负责人核实排除项。</li>
+</ul>
+<figure><a href="../../evidence-zh.png"><img loading="lazy" alt="D4 提示、证据和建议核查方法" src="../../evidence-zh.png"></a><figcaption>D4 提示、证据和建议核查方法 · 点击放大</figcaption></figure>
+
+
+<h2 id="选择复核决定">选择复核决定</h2>
+<p>展开 <strong>人工复核</strong>，填写复核人、影响、决定和具体备注。关闭项目前务必保存。未提交草稿仅在当前会话内保留。</p>
+<table>
+  <thead>
+      <tr>
+          <th>决定</th>
+          <th>适用情形</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>已确认</td>
+          <td>已证实具体错误，需要处理。</td>
+      </tr>
+      <tr>
+          <td>合理复用</td>
+          <td>复用有明确设计和记录。</td>
+      </tr>
+      <tr>
+          <td>误报</td>
+          <td>查看原始证据后确认该提示不适用。</td>
+      </tr>
+      <tr>
+          <td>证据不足</td>
+          <td>仍需取得具体材料或解释。</td>
+      </tr>
+      <tr>
+          <td>无法复查</td>
+          <td>原证据无法找回或无法评估。</td>
+      </tr>
+  </tbody>
+</table>
+<p><strong>合理复用</strong> 与 <strong>误报</strong> 保存后将关闭该记录，无法再修改。有疑问时先选 <strong>证据不足</strong>。已确认的错误修订后，记录 <strong>作者已修改</strong>。核实修订版后再选择 <strong>复查通过，已解决</strong>。终态决定不可修改。</p>
+<h2 id="交接未决问题">交接未决问题</h2>
+<p>备注可写“主图 1，Assay B5 为 45，相邻单元格为公式。请数据负责人查校准记录后再修订合计值”。点击 <strong>结束复核</strong>，分开处理待补证、待修正和待复查的事项。提示数不能用来推断作者意图。</p>
+
+
+<div class="pager"><a href="../../zh/mapping/">← 关联文稿与源数据</a><a href="../../zh/share/">报告、隐私与复查 →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · 桌面测试版 0.69.0</strong><br>生物医学科研工作者的投稿前自查工具</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../../zh/share/">隐私与分享</a> · <a href="../../zh/start/">获取测试版</a></div></div></footer>
+</body></html>

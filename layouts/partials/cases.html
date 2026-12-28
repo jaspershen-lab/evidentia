@@ -1,0 +1,21 @@
+{{ $zh := eq .Lang "zh" }}
+<div id="filters" hidden>
+<label>{{ if $zh }}搜索案例编号、关键词、图号、DOI 或文件名{{else}}Search by ID, term, panel, DOI or filename{{end}}
+<input type="search" placeholder="{{ if $zh }}例如 6h、HDAC6 或 重叠{{else}}Try 6h, HDAC6 or overlap{{end}}"></label>
+<div class="chips">
+{{ range slice (slice "all" "All" "全部") (slice "numbers" "Numbers" "数值") (slice "images" "Images" "图片") (slice "links" "Figures & sources" "图表与源数据") (slice "stats" "Statistics" "统计分析") (slice "records" "Study records" "研究记录") (slice "video" "Geng Tongxue leads" "耿同学线索") }}
+<button data-filter="{{index . 0}}" aria-pressed="{{eq (index . 0) "all"}}">{{ index . (cond $zh 2 1) }}</button>
+{{end}}</div>
+<span id="count" role="status"></span></div>
+{{ range .Site.Data.cases }}{{ $row := index . $.Lang }}
+<details class="case" id="{{ .id }}" data-tags="{{ delimit .tags " " }}{{with .lead}} video{{end}}">
+<summary><span class="kicker">{{ .id }} &nbsp; / &nbsp; {{ .journal }} · {{ .year }} &nbsp; · &nbsp; {{ if index $row 3 }}{{if $zh}}已复跑源表{{else}}Workbook replay{{end}}{{else}}{{ if $zh }}人工练习{{else}}Manual exercise{{end}}{{end}}</span><strong>{{index $row 0}}</strong></summary>
+<div class="inside"><p class="links"><a href="https://doi.org/{{.notice}}">{{if $zh}}正式撤稿公告{{else}}Retraction notice{{end}} ↗</a><a href="https://doi.org/{{.doi}}">{{if $zh}}原文{{else}}Article{{end}} ↗</a>{{with .lead}}<a href="{{.}}">{{if $zh}}耿同学视频线索{{else}}Geng Tongxue video lead{{end}} ↗</a>{{end}}<a href="#{{.id}}">#{{.id}}</a></p>
+<h3>{{if $zh}}公告要点{{else}}Notice summary{{end}}</h3><p>{{index $row 1}}</p>
+<h3>{{if $zh}}复核步骤{{else}}Review task{{end}}</h3><p>{{index $row 2}}</p>
+{{with index $row 3}}<blockquote><strong>{{if $zh}}0.69.0 数值模块与逐格核对{{else}}0.69.0 numeric module and cell checks{{end}}</strong><p>{{.}}</p></blockquote>{{end}}
+{{with .files}}<h3>{{if $zh}}出版方材料{{else}}Publisher files{{end}}</h3>
+{{range .}}<a class="file" href="{{ .url }}">{{ .name }} ↗</a>
+<small>SHA-256 &nbsp; {{.sha}}</small>{{end}}{{end}}
+<small>DOI &nbsp; {{ .doi }} &nbsp; / &nbsp; {{.notice}}</small></div>
+</details>{{end}}

@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link the evidence · Evidentia</title><meta name="description" content="Work from one reported result back to a specific population, method and set of cells.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../style.css">
+<script defer src="../site.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../" >Home</a>
+
+<a href="../start/" aria-current="page">User guide</a>
+
+<a href="../practice/" >Practice</a>
+
+<a href="../cases/" >Case library</a>
+</nav>
+<a class="lang" lang="zh-Hans" hreflang="zh-Hans" href="../zh/mapping/"><span aria-hidden="true">◎</span> 中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">User manual</div>
+<nav><a href="../start/" ><span>01</span> Your first check</a><a href="../files/" ><span>02</span> Files &amp; projects</a><a href="../scan/" ><span>03</span> Plan &amp; scan modes</a><a href="../mapping/" aria-current="page"><span>04</span> Link the evidence</a><a href="../review/" ><span>05</span> Review &amp; decisions</a><a href="../share/" ><span>06</span> Reports &amp; privacy</a><a href="../help/" ><span>07</span> Troubleshooting</a><a href="../practice/" ><span>08</span> Practice files</a><a href="../cases/" ><span>09</span> Retraction cases</a></nav>
+<div class="eyebrow">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#manuscript-statistics">Manuscript statistics</a></li>
+    <li><a href="#panels-and-source-tables">Panels and source tables</a></li>
+    <li><a href="#sample-and-matrix-mapping">Sample and matrix mapping</a></li>
+    <li><a href="#code-and-data">Code and data</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>Link the evidence</h1><p class="lead">Work from one reported result back to a specific population, method and set of cells.</p><h2 id="manuscript-statistics">Manuscript statistics</h2>
+<p>Open the document statistics result. Read the quoted passage next to the PDF page or DOCX paragraph. Check the statistic, degrees of freedom, inequality, tail and adjustment. A reported t statistic and degrees of freedom can give an expected P value even without a table. This checks the reported pair. Reproducing the underlying analysis requires the data and study design.</p>
+<p>Choose the project table in the mapping editor. Select the sheet and ranges, excluding headings and summaries. Confirm the experimental unit and method. For paired data, compare both ID ranges, missing visits and exclusions before saving. Check the test direction and whether P values have been adjusted. A literal discrepancy may disappear after accounting for rounding. If multiple tests occur in one sentence, verify the panel attached to each.</p>
+<h2 id="panels-and-source-tables">Panels and source tables</h2>
+<ol>
+<li>Select a figure link candidate. Read the panel letter and surrounding legend. Distinguish main, extended and supplementary figures with the same number.</li>
+<li>Inspect the sheet preview. Check variable, time, treatment, units and population. Verify the actual range. A plot of means may require summaries of individual observations.</li>
+<li>For extracted points, verify axis scales and calibration, especially logarithms. Look for overlapping symbols, error bars and hollow markers before accepting the count.</li>
+<li>Record reviewer, basis, experimental unit, population and exclusions. Use <strong>Confirm link</strong> or <strong>Confirm &amp; compare</strong> only when the evidence supports the match. Reject a wrong link or keep it unresolved when alternatives remain.</li>
+</ol>
+<h2 id="sample-and-matrix-mapping">Sample and matrix mapping</h2>
+<p>With eligible source tables, expand <strong>Sample mapping &amp; matrix analysis</strong> in the plan. Identify the matrix and sample information, verify orientation, sample IDs, group names and exclusions. Review duplicate and unmatched IDs. Record technical replicates separately from biological units.</p>
+<p>Verify the two groups, contrast direction, input scale and pairing before opting into calculation. The supplied scale and the set of tested features affect fold changes and FDR. Check whether all tested features are present before interpreting corrected values or differential counts. Select <strong>Save mapping</strong> or discard pending changes before proceeding. Retain the original workflow for adjusted models or unsupported designs.</p>
+<h2 id="code-and-data">Code and data</h2>
+<p>Add R or Python files under <strong>Analysis code</strong>, alongside their input tables. Inspect file references, column names, filtering, recoding, group levels and pairing order. Trace any temporary output to the script that produced it. A renamed attachment needs independent confirmation from its headers, sample IDs and documented origin. Static checks do not execute scripts. An unresolved dynamic path requires a manual record of the actual run.</p>
+
+
+<div class="pager"><a href="../scan/">← Plan &amp; scan modes</a><a href="../review/">Review &amp; decisions →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · Desktop preview 0.69.0</strong><br>Pre-submission checks for biomedical research teams</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../share/">Privacy and sharing</a> · <a href="../start/">Get the preview</a></div></div></footer>
+</body></html>

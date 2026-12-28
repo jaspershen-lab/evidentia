@@ -1,0 +1,81 @@
+
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice files · Evidentia</title><meta name="description" content="Run four exercises with synthetic data. Keep each exercise in its own project so that the output is easy to interpret.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../style.css">
+<script defer src="../site.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../" >Home</a>
+
+<a href="../start/" aria-current="page">User guide</a>
+
+<a href="../practice/" aria-current="page">Practice</a>
+
+<a href="../cases/" >Case library</a>
+</nav>
+<a class="lang" lang="zh-Hans" hreflang="zh-Hans" href="../zh/practice/"><span aria-hidden="true">◎</span> 中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">User manual</div>
+<nav><a href="../start/" ><span>01</span> Your first check</a><a href="../files/" ><span>02</span> Files &amp; projects</a><a href="../scan/" ><span>03</span> Plan &amp; scan modes</a><a href="../mapping/" ><span>04</span> Link the evidence</a><a href="../review/" ><span>05</span> Review &amp; decisions</a><a href="../share/" ><span>06</span> Reports &amp; privacy</a><a href="../help/" ><span>07</span> Troubleshooting</a><a href="../practice/" aria-current="page"><span>08</span> Practice files</a><a href="../cases/" ><span>09</span> Retraction cases</a></nav>
+<div class="eyebrow">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#1--three-formula-findings">1 · Three formula findings</a></li>
+    <li><a href="#2--similar-image-regions">2 · Similar image regions</a></li>
+    <li><a href="#3--declared-simulation">3 · Declared simulation</a></li>
+    <li><a href="#4--paired-visits-and-a-reported-p-value">4 · Paired visits and a reported P value</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>Practice files</h1><p class="lead">Run four exercises with synthetic data. Keep each exercise in its own project so that the output is easy to interpret.</p><p>Download <a download href="../downloads/practice.zip">practice.zip ↓</a>
+ and extract it, or download individual files below. Expected results refer to 0.69.0 modules. Keep the input files unchanged. The R example is for static inspection.</p>
+<h2 id="1--three-formula-findings">1 · Three formula findings</h2>
+<p>Add <a download href="../downloads/original.xlsx">original.xlsx ↓</a>
+ as <strong>Source data</strong>, name it Main figure 1 and run Standard Scan. Inspect the Assay sheet before checking these answers.</p>
+<span class="anchor" id="D4"></span>
+
+<h3 id="d4--broken-reference">D4 · Broken reference</h3>
+<p>The formula <code>=#REF!+1</code> cannot resolve its reference. D3 and D5 use C from their own row. Check an earlier version before restoring <code>=C4+1</code> in the exercise copy.</p>
+<span class="anchor" id="B5"></span>
+
+<h3 id="b5--constant-among-formulas">B5 · Constant among formulas</h3>
+<p>The cell contains 45. The neighboring rule would give 9 × 2 = 18. Check whether an exception is authorized. For this exercise, the corrected workbook uses <code>=$A5*A$2</code>.</p>
+<span class="anchor" id="C7"></span>
+
+<h3 id="c7--changed-range">C7 · Changed range</h3>
+<p><code>=SUM(A7:B6)</code> spans two rows. The intended range in this exercise is A7:B7. Verify the affected total and its dependent check cell.</p>
+<p>Create another project with <a download href="../downloads/corrected.xlsx">corrected.xlsx ↓</a>
+ alone. The formula check yielded zero findings there. Compare all three locations manually. For version testing, keep the same input filename using separate folders and copies.</p>
+<h2 id="2--similar-image-regions">2 · Similar image regions</h2>
+<p>Add <a download href="../downloads/panels.png">panels.png ↓</a>
+ as <strong>Original figures</strong> and give it a label. Inspect the single within-image match. Locate the upper-left patch near (20, 16) and lower-right patch near (488, 152) in pixels. Compare orientation and landmarks. Record what additional acquisition information you would need in a real project.</p>
+<h2 id="3--declared-simulation">3 · Declared simulation</h2>
+<p>Add <a download href="../downloads/simulation.csv">simulation.csv ↓</a>
+ as <strong>Source data</strong>. Standard screening produced one simulation-pattern record at Data A2:A51. Read the header. These values were intentionally simulated. Record the disclosure rather than treating the pattern as proof of misconduct. Repeat with Deep Scan in another project to inspect coverage and overlaps.</p>
+<h2 id="4--paired-visits-and-a-reported-p-value">4 · Paired visits and a reported P value</h2>
+<p>Import <a download href="../downloads/excerpt.docx">excerpt.docx ↓</a>
+ as <strong>Manuscript</strong>, <a download href="../downloads/visits.csv">visits.csv ↓</a>
+ as <strong>Source data</strong> and <a download href="../downloads/review.R">review.R ↓</a>
+ as <strong>Analysis code</strong>. Keep these filenames together. Do not run the script.</p>
+<ol>
+<li>Read the last paragraph. For a two-sided test, t(5) = 3.46 implies P ≈ 0.01804, inconsistent with 0.82. Confirm the two-sided assumption in Methods.</li>
+<li>Inspect the code check. The pre and post groups each have six records, but E01 and E02 swap positions. The script pairs by row. Verify subject IDs before using the scores.</li>
+<li>Align by subject ID on a copy. Post minus pre gives 3, 2, 1, 4, 0, 2. An independent paired calculation gives t ≈ 3.4641 and P ≈ 0.01796. Rounding the reported t explains the small difference from step 1. The exercise has two separate issues.</li>
+</ol>
+<p>For a real workbook with no numeric flags, try <a href="../cases/#G03">case G03</a>.</p>
+
+
+<div class="pager"><a href="../help/">← Troubleshooting</a><a href="../cases/">Retraction cases →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · Desktop preview 0.69.0</strong><br>Pre-submission checks for biomedical research teams</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../share/">Privacy and sharing</a> · <a href="../start/">Get the preview</a></div></div></footer>
+</body></html>

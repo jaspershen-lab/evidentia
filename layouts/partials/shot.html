@@ -1,0 +1,1 @@
+{{ $src := printf "%s-%s.png" .name .lang | relURL }}<figure><a href="{{ $src }}"><img loading="lazy" alt="{{ .alt }}" src="{{ $src }}"></a><figcaption>{{.alt}} · {{ if eq .lang "zh" }}点击放大{{else}}Open full size{{end}}</figcaption></figure>

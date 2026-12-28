@@ -1,0 +1,540 @@
+[
+  {
+    "id": "G01",
+    "tags": [
+      "numbers"
+    ],
+    "journal": "Nature",
+    "year": "2024",
+    "doi": "10.1038/s41586-024-08248-5",
+    "notice": "10.1038/s41586-026-10942-5",
+    "en": [
+      "HDAC6 · A constant difference",
+      "The editors raised concerns about quantitative similarities in Fig. 4c, 4f and several extended data panels.",
+      "Import MOESM7 as Source data. Select Standard Scan. In Source Data Fig.4, compare D5:D39 with E5:E39 in row order. On a copy, calculate the absolute difference in each row. Check for a documented background subtraction.",
+      "The numeric engine returned 10 records, including an approximate affine match at these ranges. All 35 absolute differences were 0.3 within 10⁻¹². Ask for the unadjusted export before interpreting this pattern."
+    ],
+    "zh": [
+      "HDAC6 · 两列相差一个常数",
+      "编辑指出图 4c、4f 及多幅扩展图的定量数据存在相似性。",
+      "将 MOESM7 作为源数据导入，选标准扫描。在 Source Data Fig.4 中按原顺序对照 D5:D39 和 E5:E39。在副本逐行计算差值的绝对值，查找是否记录过背景扣除。",
+      "数值引擎返回 10 条记录，包含这两段的近似仿射匹配。35 对原值的绝对差均为 0.3，容差 10⁻¹²。解释前先找未经调整的导出表。"
+    ],
+    "files": [
+      {
+        "name": "41586_2024_8248_MOESM7_ESM.xlsx",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08248-5/MediaObjects/41586_2024_8248_MOESM7_ESM.xlsx",
+        "sha": "b3948b6e62bf93d92cb39de68cac4338ff80f7ab546a560be898b35b41a3371c"
+      }
+    ],
+    "lead": "https://www.bilibili.com/video/BV1NEDnBbEkA/"
+  },
+  {
+    "id": "G02",
+    "tags": [
+      "numbers"
+    ],
+    "journal": "Nature Cancer",
+    "year": "2024",
+    "doi": "10.1038/s43018-023-00715-8",
+    "notice": "10.1038/s43018-026-01224-0",
+    "en": [
+      "LGR4 · Matching decimal parts",
+      "The notice discusses several quantitative results, including Extended Data Fig. 6c. This exercise compares a specific pair of sheets independently.",
+      "Import MOESM20 as Source data. Compare C3:R6 on 6b and 6c by position. Round to two places and compare the digits after the decimal point. Inspect the whole values and any rounding rules.",
+      "Four decimal-reuse records. All 64 pairs shared the two fractional digits. Matching digits do not establish that the complete values were identical."
+    ],
+    "zh": [
+      "LGR4 · 小数部分相同",
+      "公告涉及扩展图 6c 等多处定量结果。此处另行核对两张特定工作表。",
+      "将 MOESM20 作为源数据导入，逐格对照 6b 和 6c 的 C3:R6。四舍五入至两位后比较小数部分，再看完整数值和舍入规则。",
+      "得到 4 条小数重复提示。64 对数值的小数部分均相同，仍需单独核对整数部分和生成过程。"
+    ],
+    "files": [
+      {
+        "name": "43018_2023_715_MOESM20_ESM.xlsx",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43018-023-00715-8/MediaObjects/43018_2023_715_MOESM20_ESM.xlsx",
+        "sha": "acc90f672af0e986db1577a2c70278ce5eb6b6ec4fa354ee35f92aa3b405ec06"
+      }
+    ],
+    "lead": "https://www.bilibili.com/video/BV1oWo9BRE25/"
+  },
+  {
+    "id": "G03",
+    "tags": [
+      "numbers",
+      "images",
+      "links"
+    ],
+    "journal": "Nature Cell Biology",
+    "year": "2020",
+    "doi": "10.1038/s41556-020-0522-z",
+    "notice": "10.1038/s41556-026-02090-9",
+    "en": [
+      "Rab22a · When a short match is missed",
+      "The notice describes concerns about images and source data across conditions, including Extended Data Fig. 6h and 9h.",
+      "Import MOESM28 and MOESM33 together. In Sheet1 of 28 compare E92:E98 with M92:M98. Next compare E92:F97 in 28 with C101:D106 in 33. Keep headers and exclude summary rows.",
+      "Zero numeric flags. Manual comparison found seven identical readings and six matching rows across files. Inspect group definitions and whether controls were shared by design."
+    ],
+    "zh": [
+      "Rab22a · 短片段漏检",
+      "公告涉及跨条件的图片和源数据相似，包括扩展图 6h 和 9h。",
+      "同时导入 MOESM28 与 MOESM33。在 28 的 Sheet1 比较 E92:E98 和 M92:M98，再把 28 的 E92:F97 与 33 的 C101:D106 对照。保留表头，排除汇总行。",
+      "数值提示为零。逐格核对发现 7 个相同读数及跨表一致的 6 行双列数据。需核实组别定义和是否按设计共用对照。"
+    ],
+    "files": [
+      {
+        "name": "41556_2020_522_MOESM28_ESM.xlsx",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41556-020-0522-z/MediaObjects/41556_2020_522_MOESM28_ESM.xlsx",
+        "sha": "9ba2db02842bf35af791838df7a986fcce081136f9e2955082f14dd9b7458018"
+      },
+      {
+        "name": "41556_2020_522_MOESM33_ESM.xlsx",
+        "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41556-020-0522-z/MediaObjects/41556_2020_522_MOESM33_ESM.xlsx",
+        "sha": "e7ffbafce3e9a08fd818c6a595c11e9a22ddcc77f739388b409e380b335eff51"
+      }
+    ],
+    "lead": "https://www.bilibili.com/video/BV1XyRiB8ErL/"
+  },
+  {
+    "id": "RW72957",
+    "tags": [
+      "numbers",
+      "records"
+    ],
+    "journal": "PLOS ONE",
+    "year": "2023",
+    "doi": "10.1371/journal.pone.0286349",
+    "notice": "10.1371/journal.pone.0349363",
+    "en": [
+      "Berberine · Compare by assay",
+      "PLOS questioned similarities in group results across studies described as independent.",
+      "Use the comparison paper linked in the notice. Align normal, disease and rivastigmine groups by assay and units. The notice refers to Tables 5–6. Check the assay labels in article Tables 4–5 against Tables 1–2 in the other study before transcribing means and errors.",
+      ""
+    ],
+    "zh": [
+      "小檗碱 · 跨论文核对实验组",
+      "期刊质疑两项声称独立的研究中多个组别的结果过于相似。",
+      "从公告找到对照论文。按实验名和单位对应正常、疾病、利斯的明三组。公告写表 5、6，原文请按实验名定位表 4、5，与另文表 1、2 对齐后再抄录均值和误差。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0286349",
+        "sha": "610942bfb7020e3130448785d2e19023e901bcfdb955fdd6cf4dee33cf29f8d0"
+      }
+    ]
+  },
+  {
+    "id": "RW69461",
+    "tags": [
+      "images",
+      "records"
+    ],
+    "journal": "PLOS ONE",
+    "year": "2024",
+    "doi": "10.1371/journal.pone.0308947",
+    "notice": "10.1371/journal.pone.0341384",
+    "en": [
+      "Arctigenin · Overlapping fields",
+      "The editors raised concerns about overlapping fields and documentation of controls.",
+      "Compare 3A–C with 4A–C, then 8E with 8F. Mark two landmarks in each field. Check treatment, solvent and control definitions before recording a common origin.",
+      ""
+    ],
+    "zh": [
+      "牛蒡子苷元 · 局部视野重叠",
+      "编辑对局部视野重叠和对照说明提出疑问。",
+      "先比较 3A–C 和 4A–C，再比较 8E 与 8F。每处标出两个参照点，对照处理条件、溶剂及对照定义后再判断来源。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0308947",
+        "sha": "5e17441472600327abc441a9d25e80c2f5b35ece39eb94fa3d4970cb623a8a8c"
+      }
+    ]
+  },
+  {
+    "id": "RW64492",
+    "tags": [
+      "images"
+    ],
+    "journal": "PLOS ONE",
+    "year": "2022",
+    "doi": "10.1371/journal.pone.0265961",
+    "notice": "10.1371/journal.pone.0303444",
+    "en": [
+      "Cognition · Rotation and reflection",
+      "The notice reports similar panels under changes of orientation and magnification.",
+      "Inspect 5B/F and 6d/p. On copies, test reflection and quarter rotations separately. Compare internal landmarks away from lettering and the scale bar. Record any unresolved magnification difference.",
+      ""
+    ],
+    "zh": [
+      "认知研究 · 旋转与翻转",
+      "公告指出部分图像在方向或放大倍数变化后仍然相似。",
+      "检查 5B/F 与 6d/p。在副本上分别尝试镜像和 90° 旋转，对照远离文字及标尺的内部结构，记录尚未解释的倍率差。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0265961",
+        "sha": "d77a85578f7de44716052d22d7201a20d3e839583c76de07f199700377a07861"
+      }
+    ]
+  },
+  {
+    "id": "RW69604",
+    "tags": [
+      "images"
+    ],
+    "journal": "PLOS ONE",
+    "year": "2023",
+    "doi": "10.1371/journal.pone.0286903",
+    "notice": "10.1371/journal.pone.0340045",
+    "en": [
+      "LCZ696 · Aspect ratio and contrast",
+      "Panels for different conditions showed similarities despite differences in aspect ratio or tone.",
+      "Start at 6A and 6D. Compare boundaries and relative spacing of features at the original aspect ratio first. Request uncropped material if only the background appears similar.",
+      ""
+    ],
+    "zh": [
+      "LCZ696 · 纵横比与对比度",
+      "公告讨论了不同条件下图片的相似性，以及比例和色阶的差异。",
+      "从 6A、6D 开始，按原比例比较边界和特征点间距。仅背景相似时，保留疑问并索取未裁剪原图。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0286903",
+        "sha": "8173feb1924ab53b5bc59f6a3a7768f3a2db02181c3491246365c718bf1ac7ea"
+      }
+    ]
+  },
+  {
+    "id": "RW62408",
+    "tags": [
+      "images"
+    ],
+    "journal": "Nature Communications",
+    "year": "2022",
+    "doi": "10.1038/s41467-022-33734-7",
+    "notice": "10.1038/s41467-025-57248-0",
+    "en": [
+      "Cardiac regeneration · Adjacent fields",
+      "The notice discusses partial overlap and an explanation involving fields from one section.",
+      "Check upper left 2e against lower right 5e, then upper left 2l against lower left 5e. Map field, section and animal IDs separately before counting independent replicates.",
+      ""
+    ],
+    "zh": [
+      "心脏再生 · 相邻视野",
+      "公告讨论局部重叠，并记录来自同一切片不同视野的解释。",
+      "比较 2e 左上与 5e 右下、2l 左上与 5e 左下。分别记录视野、切片和动物编号，再核算独立重复数。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://www.nature.com/articles/s41467-022-33734-7.pdf",
+        "sha": "0d3db1466db3e84cd4e0ce940a924b115824b63c9e32c07059be15df15c7d736"
+      }
+    ]
+  },
+  {
+    "id": "RW65468",
+    "tags": [
+      "images",
+      "links"
+    ],
+    "journal": "Nature Communications",
+    "year": "2021",
+    "doi": "10.1038/s41467-020-20733-9",
+    "notice": "10.1038/s41467-025-59975-w",
+    "en": [
+      "Nicotine · Fluorescence across conditions",
+      "The notice describes similar animal and tissue images, sometimes with different intensities.",
+      "Inventory 1B/H, 2A, 3D and the supplementary panels named in the notice. Match each label to a specimen and channel. Compare shapes separately from brightness. Ask for the acquisition log.",
+      ""
+    ],
+    "zh": [
+      "尼古丁 · 跨组荧光图",
+      "公告描述多组动物和组织图片相似，部分荧光强度不同。",
+      "列出 1B/H、2A、3D 和公告点名的补图。每个标签对应到个体和通道，分开比较轮廓与亮度，并核对采集日志。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://www.nature.com/articles/s41467-020-20733-9.pdf",
+        "sha": "0ac7abd8b499fe1ef4ec6fbad5a44e84a78bbf709400047c8004aaaa5bba5037"
+      }
+    ]
+  },
+  {
+    "id": "RW74897",
+    "tags": [
+      "links",
+      "images"
+    ],
+    "journal": "Nature Communications",
+    "year": "2023",
+    "doi": "10.1038/s41467-023-42740-2",
+    "notice": "10.1038/s41467-026-75939-0",
+    "en": [
+      "DNAzyme · Plot and panel labels",
+      "The authors reported duplicated or mislabeled images and plotting errors during their review.",
+      "Make a row for each of 8a/c/g/h and 9c/d/g. Record the displayed label, specimen ID, source column and plotted quantity. Trace each discrepancy to the first inconsistent file. Leave missing links open.",
+      ""
+    ],
+    "zh": [
+      "DNAzyme · 绘图与标签错配",
+      "作者复核时报告图片重复、标注错误和绘图数据错误。",
+      "为 8a/c/g/h、9c/d/g 各建一行，记录图签、个体编号、源列和绘图量。追溯到最早不一致的文件，找不到来源的项目保留待核。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://www.nature.com/articles/s41467-023-42740-2.pdf",
+        "sha": "9a293cd0c8b659a02856afcf6a94ebea008ffa6a42660fe1d694c52e7cb03748"
+      }
+    ]
+  },
+  {
+    "id": "RW75092",
+    "tags": [
+      "links",
+      "images"
+    ],
+    "journal": "Nature Communications",
+    "year": "2019",
+    "doi": "10.1038/s41467-019-10847-0",
+    "notice": "10.1038/s41467-026-70557-2",
+    "en": [
+      "Near-infrared light · Representative images",
+      "The authors identified errors in choosing representative images after checking original records.",
+      "List the sources of Fig. 6a, Supplementary 10a and 21a. Look for repeated regions across files. Check whether a shared control was planned, labeled and counted once.",
+      ""
+    ],
+    "zh": [
+      "近红外光 · 代表图选择",
+      "作者回查原始记录后指出选择代表图时发生错误。",
+      "列出图 6a、补图 10a 与 21a 的来源，找出跨文件重复区域，核实共用对照是否事先设计、注明且只计一次。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://www.nature.com/articles/s41467-019-10847-0.pdf",
+        "sha": "94cf92518ddda8ac5bd76145521f88af1ece889b98f663bd36674c72e16045fd"
+      }
+    ]
+  },
+  {
+    "id": "RW64368",
+    "tags": [
+      "stats",
+      "records"
+    ],
+    "journal": "PLOS ONE",
+    "year": "2021",
+    "doi": "10.1371/journal.pone.0246581",
+    "notice": "10.1371/journal.pone.0301648",
+    "en": [
+      "Biomarkers · Unmeasured scores",
+      "The authors described including controls with assigned scores despite no ADOS measurement in the correlation analysis.",
+      "Unzip s003 locally. In S3_Dataset.csv cross-tabulate Group and ADOS Total Score. Reconcile measured versus assigned values with the methods and the notice. Compare eligible counts before considering a new correlation.",
+      ""
+    ],
+    "zh": [
+      "生物标志物 · 未测量的评分",
+      "作者说明相关分析纳入了未测量 ADOS 却被赋分的对照。",
+      "在本地解压 s003，交叉核对 S3_Dataset.csv 中的 Group 与 ADOS Total Score。根据方法和公告区分实际测量与赋值，比较合格人数后再考虑复算相关性。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0246581",
+        "sha": "f1f5a6fccb33a40c0bea5969957984f9e68c0b3aeed6b0637cdced99b64357bf"
+      },
+      {
+        "name": "s003.zip",
+        "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0246581.s003",
+        "sha": "16d9ba7d77b30d6cc86833933ab4bd0193833a051dddcc432e0f6a14adac4a73"
+      }
+    ]
+  },
+  {
+    "id": "RW41679",
+    "tags": [
+      "stats"
+    ],
+    "journal": "PLOS ONE",
+    "year": "2020",
+    "doi": "10.1371/journal.pone.0229035",
+    "notice": "10.1371/journal.pone.0280174",
+    "en": [
+      "Prosthetics · A claim of no effect",
+      "Statistical review questioned whether the data could support the stated absence of an effect.",
+      "Read the title and appendix Tables 1–2. Draw the ±0.3% bounds discussed in the notice. Check if each interval lies entirely inside them. A large P value alone cannot demonstrate equivalence.",
+      ""
+    ],
+    "zh": [
+      "假肢 · 如何判断无影响",
+      "统计复审质疑现有数据能否支持无影响的结论。",
+      "对照标题和附录表 1、2，标出公告讨论的 ±0.3% 边界。逐个区间检查能否完全落在范围内。仅靠较大的 P 值无法证明等效。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0229035",
+        "sha": "cc669a33526a8db544b9aef0c3b7fb1472d956d22db3dadcd9aff2a4db09382a"
+      }
+    ]
+  },
+  {
+    "id": "RW70927",
+    "tags": [
+      "stats"
+    ],
+    "journal": "Nature Communications",
+    "year": "2022",
+    "doi": "10.1038/s41467-022-34704-9",
+    "notice": "10.1038/s41467-026-73429-x",
+    "en": [
+      "Daylight saving · Time windows",
+      "The editors questioned the stability of associations near clock changes. The authors disagreed with retraction.",
+      "Read the models for Figs. 1–2 and the supplementary plots. Tabulate window width, season and covariates for each estimate. Identify what must be refit to evaluate the narrower windows.",
+      ""
+    ],
+    "zh": [
+      "夏令时 · 分析窗口",
+      "编辑质疑换时点附近关联的稳定性，作者不同意撤稿。",
+      "阅读图 1、2 和补图的模型。逐项列出窗口宽度、季节与协变量，标记哪些估计必须用更窄时间窗重新拟合。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://www.nature.com/articles/s41467-022-34704-9.pdf",
+        "sha": "be9fa8f3b05a6c2388c952a4e1fac5f764ed7fddcb6b910543676ad0d2f13d42"
+      }
+    ]
+  },
+  {
+    "id": "RW75078",
+    "tags": [
+      "stats"
+    ],
+    "journal": "Nature Communications",
+    "year": "2023",
+    "doi": "10.1038/s41467-023-41351-1",
+    "notice": "10.1038/s41467-026-70970-7",
+    "en": [
+      "Sirtuin 1 · Units and multiple testing",
+      "The notice concerns statistical tests, multiplicity, technical replication and missing data. Several authors disagreed.",
+      "Pick one multi-group comparison in Figs. 1–6. Count independent animals separately from wells. List all pairwise tests, their shared hypothesis family and correction. Recheck the legend against supplementary 2, 4 and 5.",
+      ""
+    ],
+    "zh": [
+      "Sirtuin 1 · 实验单位与多重检验",
+      "公告涉及统计检验、多重校正、技术重复和数据缺失，部分作者持不同意见。",
+      "从图 1–6 选一处多组比较，分开数动物和孔。列出两两检验、同一组假设及校正方法，并对照补图 2、4、5 复核图例。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://www.nature.com/articles/s41467-023-41351-1.pdf",
+        "sha": "3aad2fb27d1cc03fcdc8aaaa0f9ad9a1b31915964b0f2c7f2ad8e55cb21f7b55"
+      }
+    ]
+  },
+  {
+    "id": "G20",
+    "tags": [
+      "records",
+      "links"
+    ],
+    "journal": "Nature",
+    "year": "2026",
+    "doi": "10.1038/s41586-026-10113-6",
+    "notice": "10.1038/s41586-026-11525-0",
+    "en": [
+      "Chd3 · Frequencies and study records",
+      "The notice discusses errors in reported frequencies and animal protocol approval.",
+      "For Extended Data 10d/f/h/j list numerator, denominator, exclusions and version. Compare against the record used to prepare each panel. Confirm dates and approved procedures independently with the responsible office.",
+      ""
+    ],
+    "zh": [
+      "Chd3 · 频率与研究记录",
+      "公告涉及报告频率有误和动物研究审批问题。",
+      "为扩展图 10d/f/h/j 列出分子、分母、排除项和版本，对照各图制作记录。审批时间与获批项目另向主管部门核实。",
+      ""
+    ],
+    "files": []
+  },
+  {
+    "id": "RW64500",
+    "tags": [
+      "records"
+    ],
+    "journal": "PLOS ONE",
+    "year": "2018",
+    "doi": "10.1371/journal.pone.0208143",
+    "notice": "10.1371/journal.pone.0322666",
+    "en": [
+      "Occupational stress · Overlapping samples",
+      "The notice addresses shared samples, reporting overlap and uncertainty about approval dates.",
+      "Compare Fig. 1 and Tables 1–2 with references 3–4 in the notice. Draw a timeline of recruitment and approval. Mark which outcomes were disclosed as shared. Missing documentation remains unresolved.",
+      ""
+    ],
+    "zh": [
+      "职业压力 · 样本重叠",
+      "公告涉及共享样本、重复报告和审批日期疑问。",
+      "将图 1 和表 1、2 对照公告文献 3、4，绘制招募与审批时间线，标记哪些结局已明确披露共用。资料缺失时保留待核。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0208143",
+        "sha": "37cc826cb3301958aa071051c72f73f8a5495a2869e22997e6e5f643e485578b"
+      }
+    ]
+  },
+  {
+    "id": "RW38639",
+    "tags": [
+      "records"
+    ],
+    "journal": "PLOS ONE",
+    "year": "2021",
+    "doi": "10.1371/journal.pone.0254892",
+    "notice": "10.1371/journal.pone.0273606",
+    "en": [
+      "Liver imaging · Reused cohort",
+      "The notice discusses use of the same patients and measurements in two publications without adequate disclosure.",
+      "Compare eligibility, dates and ATI measurements with reference 2 in the notice. Separate the new research question from shared measurements. Check for an explicit cross-reference before reporting overlap.",
+      ""
+    ],
+    "zh": [
+      "肝脏影像 · 队列再利用",
+      "公告涉及两篇论文使用同一批患者及测量结果且披露不足。",
+      "对照公告文献 2 的入组条件、日期和 ATI 测量，区分新的研究问题与沿用测量，并核查是否明确交叉引用。",
+      ""
+    ],
+    "files": [
+      {
+        "name": "article.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?type=printable&id=10.1371/journal.pone.0254892",
+        "sha": "c83e0c24b847cc8da7e738df8ce6c28b55e8b5a4d28fcc0a5951acbabb48a331"
+      }
+    ]
+  }
+]

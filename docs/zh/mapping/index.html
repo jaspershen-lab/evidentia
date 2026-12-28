@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关联文稿与源数据 · Evidentia</title><meta name="description" content="从一条报告结果出发，逐步找到分析人群、计算方法和具体单元格。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../../icon.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script>
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="../../zh/"><img src="../../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../../zh/" >首页</a>
+
+<a href="../../zh/start/" aria-current="page">使用指南</a>
+
+<a href="../../zh/practice/" >模拟练习</a>
+
+<a href="../../zh/cases/" >撤稿案例</a>
+</nav>
+<a class="lang" lang="en" hreflang="en" href="../../mapping/"><span aria-hidden="true">◎</span> English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">使用手册</div>
+<nav><a href="../../zh/start/" ><span>01</span> 第一次自查</a><a href="../../zh/files/" ><span>02</span> 文件与项目</a><a href="../../zh/scan/" ><span>03</span> 检测计划与扫描模式</a><a href="../../zh/mapping/" aria-current="page"><span>04</span> 关联文稿与源数据</a><a href="../../zh/review/" ><span>05</span> 证据与人工复核</a><a href="../../zh/share/" ><span>06</span> 报告、隐私与复查</a><a href="../../zh/help/" ><span>07</span> 常见问题</a><a href="../../zh/practice/" ><span>08</span> 模拟练习</a><a href="../../zh/cases/" ><span>09</span> 撤稿案例库</a></nav>
+<div class="eyebrow">本页目录</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#文稿统计复算">文稿统计复算</a></li>
+    <li><a href="#子图与源表">子图与源表</a></li>
+    <li><a href="#样本与矩阵映射">样本与矩阵映射</a></li>
+    <li><a href="#代码与数据">代码与数据</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>关联文稿与源数据</h1><p class="lead">从一条报告结果出发，逐步找到分析人群、计算方法和具体单元格。</p><h2 id="文稿统计复算">文稿统计复算</h2>
+<p>打开文稿统计复算结果，对照 PDF 页或 DOCX 段落阅读原句。检查统计量、自由度、不等号、单侧或双侧及多重校正。仅凭 t 值和自由度就可能算出相应的 P 值，这一步核对报告中的两个数。要从头复现分析，还需要源数据和研究设计。</p>
+<p>在映射编辑器选择项目源表、工作表和范围，去掉标题和汇总行。确认实验单位和方法。配对时先比对两组样本编号、缺失访视和排除项，再保存。检查检验方向、P 值是否校正，留意四舍五入带来的表面差异。同一句中有多项检验时逐一核对子图。</p>
+<h2 id="子图与源表">子图与源表</h2>
+<ol>
+<li>选择图表关联候选，核对子图字母和上下文图例。注意区分编号相同的主图、扩展图和补图。</li>
+<li>预览工作表，核对变量、时间点、处理、单位和分析人群。确认具体取值范围。均值图需要先对个体读数做相同的汇总。</li>
+<li>对提取的散点核实坐标轴尺度与标定，尤其是对数轴。检查点的叠加、误差线和空心标记，再判断点数。</li>
+<li>填写复核人、依据、实验单位、人群和排除项。证据充分时选择 <strong>确认关联</strong> 或 <strong>确认并比较</strong>。明确错误的候选可拒绝，存在多种解释时保留未决。</li>
+</ol>
+<h2 id="样本与矩阵映射">样本与矩阵映射</h2>
+<p>输入符合条件的表格后，在计划中展开 <strong>样本映射与矩阵分析</strong>。指定矩阵和样本信息表，检查行列方向、样本编号、组名和排除项，复核重复及未匹配编号。技术重复和生物学单位要分别记录。</p>
+<p>启用复算前，核对两组选择、比较方向、输入尺度和配对关系。输入尺度和参与检验的特征集合会影响倍数变化与 FDR。只提供显著特征时，不能据此核实完整的校正结果和差异数量。点击 <strong>保存映射</strong> 或放弃未保存的修改。涉及协变量调整或不支持的设计时，请回到原分析流程。</p>
+<h2 id="代码与数据">代码与数据</h2>
+<p>将 R 或 Python 文件放到 <strong>分析代码</strong>，同时添加输入表格。查看文件引用、列名、筛选、重编码、分组和配对顺序。临时表要追溯到生成它的脚本。若出版社改了附件名，结合表头、样本编号和文件出处独立确认。软件静态分析脚本，不执行代码。动态路径无法解析时，另查实际运行记录。</p>
+
+
+<div class="pager"><a href="../../zh/scan/">← 检测计划与扫描模式</a><a href="../../zh/review/">证据与人工复核 →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · 桌面测试版 0.69.0</strong><br>生物医学科研工作者的投稿前自查工具</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../../zh/share/">隐私与分享</a> · <a href="../../zh/start/">获取测试版</a></div></div></footer>
+</body></html>

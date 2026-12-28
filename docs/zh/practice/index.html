@@ -1,0 +1,81 @@
+
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模拟练习 · Evidentia</title><meta name="description" content="四组练习均使用模拟数据，请每组单独建一个项目，方便对照结果。">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../../icon.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script>
+</head><body>
+<a class="skip" href="#main">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="../../zh/"><img src="../../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../../zh/" >首页</a>
+
+<a href="../../zh/start/" aria-current="page">使用指南</a>
+
+<a href="../../zh/practice/" aria-current="page">模拟练习</a>
+
+<a href="../../zh/cases/" >撤稿案例</a>
+</nav>
+<a class="lang" lang="en" hreflang="en" href="../../practice/"><span aria-hidden="true">◎</span> English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">使用手册</div>
+<nav><a href="../../zh/start/" ><span>01</span> 第一次自查</a><a href="../../zh/files/" ><span>02</span> 文件与项目</a><a href="../../zh/scan/" ><span>03</span> 检测计划与扫描模式</a><a href="../../zh/mapping/" ><span>04</span> 关联文稿与源数据</a><a href="../../zh/review/" ><span>05</span> 证据与人工复核</a><a href="../../zh/share/" ><span>06</span> 报告、隐私与复查</a><a href="../../zh/help/" ><span>07</span> 常见问题</a><a href="../../zh/practice/" aria-current="page"><span>08</span> 模拟练习</a><a href="../../zh/cases/" ><span>09</span> 撤稿案例库</a></nav>
+<div class="eyebrow">本页目录</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#1--三条公式提示">1 · 三条公式提示</a></li>
+    <li><a href="#2--局部图片相似">2 · 局部图片相似</a></li>
+    <li><a href="#3--已声明的模拟数据">3 · 已声明的模拟数据</a></li>
+    <li><a href="#4--配对访视和报告中的-p-值">4 · 配对访视和报告中的 P 值</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>模拟练习</h1><p class="lead">四组练习均使用模拟数据，请每组单独建一个项目，方便对照结果。</p><p>下载 <a download href="../../downloads/practice.zip">practice.zip ↓</a>
+ 并解压，也可以按下文逐个下载。预期结果来自 0.69.0 的相应模块。保留输入原件，R 示例仅用于静态核查。</p>
+<h2 id="1--三条公式提示">1 · 三条公式提示</h2>
+<p>将 <a download href="../../downloads/original.xlsx">original.xlsx ↓</a>
+ 加到 <strong>源数据</strong>，命名为 Main figure 1（主图 1），运行标准扫描。先看 Assay 表，再对照以下答案。</p>
+<span class="anchor" id="D4"></span>
+
+<h3 id="d4--公式含失效引用">D4 · 公式含失效引用</h3>
+<p>公式 <code>=#REF!+1</code> 已找不到对应引用。D3 和 D5 都使用同行 C 列。核对早期版本，再在练习副本恢复 <code>=C4+1</code>。</p>
+<span class="anchor" id="B5"></span>
+
+<h3 id="b5--一列公式中出现常数">B5 · 一列公式中出现常数</h3>
+<p>该格为 45，按邻行规则计算为 9 × 2 = 18。先查是否有特例依据。本练习修订版采用 <code>=$A5*A$2</code>。</p>
+<span class="anchor" id="C7"></span>
+
+<h3 id="c7--求和范围改变">C7 · 求和范围改变</h3>
+<p><code>=SUM(A7:B6)</code> 横跨两行。本练习预期范围为 A7:B7。请同时核对受影响的合计值与引用它的检查列。</p>
+<p>另建项目，只导入 <a download href="../../downloads/corrected.xlsx">corrected.xlsx ↓</a>
+。修订表的公式检测得到零条提示。逐一人工确认原来的三个位置。做版本比较时，可在不同文件夹中为两个副本保留相同文件名。</p>
+<h2 id="2--局部图片相似">2 · 局部图片相似</h2>
+<p>将 <a download href="../../downloads/panels.png">panels.png ↓</a>
+ 加到 <strong>原始图片</strong>，选择名称。检查一条图内相似记录。在原图左上方约 (20, 16) 与右下方约 (488, 152) 像素处找到两个区域。对比方向与参照点，记录真实实验中还需索取哪些采集信息。</p>
+<h2 id="3--已声明的模拟数据">3 · 已声明的模拟数据</h2>
+<p>将 <a download href="../../downloads/simulation.csv">simulation.csv ↓</a>
+ 作为 <strong>源数据</strong> 导入。标准筛查在 Data A2:A51 产生一条模拟数列提示。请读表头。这列是有意模拟的数据，应记录模拟说明，单凭匹配无法判断科研不端。另建项目用深度扫描复查覆盖范围及重叠情况。</p>
+<h2 id="4--配对访视和报告中的-p-值">4 · 配对访视和报告中的 P 值</h2>
+<p>分别将 <a download href="../../downloads/excerpt.docx">excerpt.docx ↓</a>
+、<a download href="../../downloads/visits.csv">visits.csv ↓</a>
+ 和 <a download href="../../downloads/review.R">review.R ↓</a>
+ 加入 <strong>论文主稿</strong>、<strong>源数据</strong> 和 <strong>分析代码</strong>。保留文件名，无需运行脚本。</p>
+<ol>
+<li>阅读最后一段。按双侧检验，t(5) = 3.46 对应 P ≈ 0.01804，与 0.82 不一致。在方法部分确认双侧假设。</li>
+<li>查看代码核查。前后两组各有 6 行，但 E01、E02 的顺序互换了。脚本按行配对，应先查同一行是否对应同一个体。</li>
+<li>在副本按样本编号对齐，后测减前测得到 3、2、1、4、0、2。独立配对复算得到 t ≈ 3.4641，P ≈ 0.01796。与第一步的微小差异源自报告中的 t 值已舍入。这里有两处需要分别修正的问题。</li>
+</ol>
+<p>再试试零数值提示的真实工作簿<a href="../../zh/cases/#G03">案例 G03</a>。</p>
+
+
+<div class="pager"><a href="../../zh/help/">← 常见问题</a><a href="../../zh/cases/">撤稿案例库 →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · 桌面测试版 0.69.0</strong><br>生物医学科研工作者的投稿前自查工具</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../../zh/share/">隐私与分享</a> · <a href="../../zh/start/">获取测试版</a></div></div></footer>
+</body></html>

@@ -1,0 +1,78 @@
+
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first check · Evidentia</title><meta name="description" content="Follow a single Excel workbook from import to a saved decision. No manuscript or account is required.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../style.css">
+<script defer src="../site.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../icon.svg" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+
+<a href="../" >Home</a>
+
+<a href="../start/" aria-current="page">User guide</a>
+
+<a href="../practice/" >Practice</a>
+
+<a href="../cases/" >Case library</a>
+</nav>
+<a class="lang" lang="zh-Hans" hreflang="zh-Hans" href="../zh/start/"><span aria-hidden="true">◎</span> 中文</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="book ">
+<aside><div class="side"><div class="eyebrow">User manual</div>
+<nav><a href="../start/" aria-current="page"><span>01</span> Your first check</a><a href="../files/" ><span>02</span> Files &amp; projects</a><a href="../scan/" ><span>03</span> Plan &amp; scan modes</a><a href="../mapping/" ><span>04</span> Link the evidence</a><a href="../review/" ><span>05</span> Review &amp; decisions</a><a href="../share/" ><span>06</span> Reports &amp; privacy</a><a href="../help/" ><span>07</span> Troubleshooting</a><a href="../practice/" ><span>08</span> Practice files</a><a href="../cases/" ><span>09</span> Retraction cases</a></nav>
+<div class="eyebrow">On this page</div><nav id="TableOfContents">
+  <ul>
+    <li><a href="#get-the-desktop-preview">Get the desktop preview</a></li>
+    <li><a href="#create-practice-01">Create Practice-01</a></li>
+    <li><a href="#run-the-checks">Run the checks</a></li>
+    <li><a href="#save-a-decision">Save a decision</a></li>
+    <li><a href="#return-to-the-project">Return to the project</a></li>
+  </ul>
+</nav></div>
+</aside>
+<article><div class="eyebrow">Evidentia &nbsp; / &nbsp; 0.69.0</div>
+<h1>Your first check</h1><p class="lead">Follow a single Excel workbook from import to a saved decision. No manuscript or account is required.</p><h2 id="get-the-desktop-preview">Get the desktop preview</h2>
+<p>This website provides instructions and training files. Keep study materials on your computer. To request the 0.69.0 evaluation build, <a href="mailto:xiaotao.shen@ntu.edu.sg?subject=Evidentia%20preview">contact Shen Lab</a>. Include your operating system and processor. Please leave out manuscripts, data and participant identifiers.</p>
+<ul>
+<li><strong>Mac with Apple silicon</strong> — Extract the mac-arm64 ZIP to a local folder. Keep Evidentia.app intact and open it in Finder.</li>
+<li><strong>Windows x64</strong> — Extract the complete win-x64 ZIP. Open Evidentia.exe inside Evidentia-win-x64. Keep its resources and libraries alongside it. Physical Windows testing is still pending.</li>
+<li>Verify the package origin before opening. If the system blocks it, stop and contact your lab administrator. Keep security protections enabled.</li>
+</ul>
+<p>The app starts in English. Choose <strong>中文</strong> at the top right to change language. You can disconnect from the network after downloading the examples.</p>
+<h2 id="create-practice-01">Create Practice-01</h2>
+<ol>
+<li>Download <a download href="../downloads/original.xlsx">original.xlsx ↓</a>
+. Keep the file unchanged. Open the desktop app.</li>
+<li>Select <strong>New audit</strong>, enter <strong>Practice-01</strong> under <strong>Project name</strong> and choose <strong>Choose folder</strong>. Select a writable parent folder outside cloud sync. Click <strong>Create project</strong>.</li>
+<li>Under <strong>Upload files</strong>, drop the workbook in <strong>Source data</strong> or use <strong>Browse</strong>. Choose <strong>Main figure 1</strong> beside the workbook. Leave all other slots empty.</li>
+</ol>
+<figure><a href="../files-en.png"><img loading="lazy" alt="A named workbook is enough to start" src="../files-en.png"></a><figcaption>A named workbook is enough to start · Open full size</figcaption></figure>
+
+
+<h2 id="run-the-checks">Run the checks</h2>
+<p>Select <strong>Next</strong>. Under <strong>Analysis plan</strong>, keep <strong>Standard Scan</strong>. Confirm that the workbook appears in the plan. Select <strong>Run analysis</strong> and wait for <strong>Project dashboard</strong>. If a check is incomplete, note the reason before interpreting the count.</p>
+<figure><a href="../plan-en.png"><img loading="lazy" alt="Analysis plan for one workbook" src="../plan-en.png"></a><figcaption>Analysis plan for one workbook · Open full size</figcaption></figure>
+
+
+<h2 id="save-a-decision">Save a decision</h2>
+<ol>
+<li>Expect three formula flags in this exercise. Select <strong>Review pending flags</strong> and open the broken reference at <strong>Assay D4</strong>. The formula reads <code>=#REF!+1</code>.</li>
+<li>Choose <strong>Open full evidence</strong> to inspect the surrounding rows. Compare D3 and D5. The intended reference still needs a source.</li>
+<li>Expand <strong>Manual review</strong>, enter a reviewer name, choose <strong>Confirmed</strong> for the broken reference, set impact according to the evidence, and enter a note such as “Assay D4 contains #REF!. Check the prior formula and downstream totals.” Click <strong>Save review</strong>. The queue may advance.</li>
+<li>Review B5 and C7 using the <a href="../practice/">practice answers</a>. Select <strong>Finish review</strong> and inspect outstanding actions.</li>
+</ol>
+<h2 id="return-to-the-project">Return to the project</h2>
+<p>Go to <strong>Open project</strong> and select the folder Practice-01 containing <code>evidentia.json</code>. Check the saved note at D4. A completed project opens from its saved results. To run the corrected version use a new project.</p>
+
+
+<div class="pager"><a href="../files/">Files &amp; projects →</a></div>
+</article>
+</div></main>
+<footer><div class="wrap foot"><div><strong>Evidentia · Desktop preview 0.69.0</strong><br>Pre-submission checks for biomedical research teams</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="../share/">Privacy and sharing</a> · <a href="../start/">Get the preview</a></div></div></footer>
+</body></html>

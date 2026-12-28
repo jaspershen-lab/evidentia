@@ -1,0 +1,21 @@
+{{ $zh := eq .Lang "zh" }}{{ $home := .Site.Home }}
+<!doctype html>
+<html lang="{{ .Site.Language.LanguageCode }}"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }} · Evidentia</title><meta name="description" content="{{ .Description }}">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="{{ "icon.svg" | relURL }}"><link rel="stylesheet" href="{{ "style.css" | relURL }}">
+<script defer src="{{ "site.js" | relURL }}"></script>
+</head><body>
+<a class="skip" href="#main">{{ if $zh }}跳到正文{{else}}Skip to content{{end}}</a>
+<header><div class="wrap bar">
+<a class="brand" href="{{ $home.RelPermalink }}"><img src="{{ "icon.svg" | relURL }}" alt="" width="36" height="36">Evidentia<span>.</span></a>
+<nav class="primary">
+{{ range slice (slice "/" "Home" "首页") (slice "/start" "User guide" "使用指南") (slice "/practice" "Practice" "模拟练习") (slice "/cases" "Case library" "撤稿案例") }}
+{{ $target := $.Site.GetPage (index . 0) }}<a href="{{ $target.RelPermalink }}" {{ if or (eq $target $) (and $.Params.chapter (eq (index . 0) "/start")) }}aria-current="page"{{end}}>{{index . (cond $zh 2 1)}}</a>
+{{end}}</nav>
+{{ range .Translations }}<a class="lang" lang="{{ .Site.Language.LanguageCode }}" hreflang="{{ .Site.Language.LanguageCode }}" href="{{ .RelPermalink }}"><span aria-hidden="true">◎</span> {{ .Site.Language.LanguageName }}</a>{{ end }}
+</div></header>
+<main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
+<footer><div class="wrap foot"><div><strong>Evidentia · {{ if $zh }}桌面测试版{{else}}Desktop preview{{end}} {{ .Site.Params.version }}</strong><br>{{ if $zh }}生物医学科研工作者的投稿前自查工具{{else}}Pre-submission checks for biomedical research teams{{end}}</div><div><a href="https://shen-lab.org/">Shen Lab ↗</a> · <a href="mailto:xiaotao.shen@ntu.edu.sg">xiaotao.shen@ntu.edu.sg</a><br><a href="{{ (.Site.GetPage "/share").RelPermalink }}">{{ if $zh }}隐私与分享{{else}}Privacy and sharing{{end}}</a> · <a href="{{ (.Site.GetPage "/start").RelPermalink }}">{{ if $zh }}获取测试版{{else}}Get the preview{{end}}</a></div></div></footer>
+</body></html>
